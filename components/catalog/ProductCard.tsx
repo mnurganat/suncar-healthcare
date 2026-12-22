@@ -11,7 +11,7 @@ interface ProductCardProps {
 export default function ProductCard({ product, categorySlug }: ProductCardProps) {
   const locale = useLocale();
   const t = useTranslations("product");
-  const href = `/${locale}/catalog/${categorySlug ?? "all"}/${product.slug}`;
+  const href = `/${locale}/catalog/${categorySlug ?? product.category?.slug}/${product.slug}`;
 
   return (
     <Link
@@ -54,7 +54,7 @@ export default function ProductCard({ product, categorySlug }: ProductCardProps)
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <span style={{ fontSize: 12, fontWeight: 700, color: "var(--blue)", letterSpacing: "0.04em" }}>
-            {product.price ?? t("price_default")}
+            {product.price || t("price_default")}
           </span>
           <span style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", letterSpacing: "0.06em", textTransform: "uppercase" }}>
             {t("more")}

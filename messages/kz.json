@@ -55,7 +55,13 @@
     "no_products": "Тауарлар табылмады",
     "load_more": "Тағы жүктеу",
     "pagination_prev": "Артқа",
-    "pagination_next": "Алға"
+    "pagination_next": "Алға",
+    "meta_description": "Suncar Healthcare компаниясының Қазақстандағы диагностикалық және медициналық жабдықтар каталогы.",
+    "category_meta": "{name}: Қазақстанда жеткізу, орнату және сервис. Suncar Healthcare.",
+    "product_meta": "{name}. Қазақстан бойынша жеткізу және сервис. Suncar Healthcare.",
+    "view": "Қарау",
+    "expand": "Ашу",
+    "collapse": "Жабу"
   },
   "product": {
     "price_label": "Құны",
@@ -68,7 +74,9 @@
     "related_title": "Ұқсас тауарлар",
     "related_subtitle": "Каталогтан басқа тауарлар",
     "more": "Толығырақ →",
-    "bestseller": "Хит сатылымдар"
+    "bestseller": "Хит сатылымдар",
+    "photo_placeholder": "Тауар фотосы",
+    "related_more": "Осы бөлімнен"
   },
   "lead_form": {
     "title": "Коммерциялық ұсыныс сұрату",

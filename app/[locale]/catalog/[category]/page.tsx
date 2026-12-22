@@ -1,23 +1,17 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { getCategoryBySlug, getProducts, getAllCategorySlugs } from "@/lib/supabase/queries";
+import { getCategories, getCategoryBySlug, getProducts, getAllCategorySlugs } from "@/lib/supabase/queries";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import ProductCard from "@/components/catalog/ProductCard";
 import CategoryTree from "@/components/catalog/CategoryTree";
-import CATEGORIES from "@/data/categoryTree";
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const locales = routing.locales;
-  // Always include hardcoded category slugs (both parents and subcategories)
-  const hardcodedSlugs = CATEGORIES.map((c) => c.slug);
-  try {
-    const dbSlugs = await getAllCategorySlugs();
-    const allSlugs = Array.from(new Set([...hardcodedSlugs, ...dbSlugs]));
-    return locales.flatMap((locale) => allSlugs.map((category) => ({ locale, category })));
-  } catch {
-    return locales.flatMap((locale) => hardcodedSlugs.map((category) => ({ locale, category })));
-  }
+  const slugs = await getAllCategorySlugs();
+  return routing.locales.flatMap((locale) => slugs.map((category) => ({ locale, category })));
 }
 
 export async function generateMetadata({
@@ -27,40 +21,18 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, category } = await params;
   setRequestLocale(locale);
-  try {
-    const cat = await getCategoryBySlug(category, locale);
-    const mockCat = MOCK_CATEGORIES.find((c) => c.slug === category);
-    const name = cat?.name ?? mockCat?.name ?? category;
-    return {
-      title: name,
-      description: `Купить ${name} в Казахстане. Suncar Healthcare — официальный дистрибьютор.`,
-      alternates: { canonical: `https://suncarhealthcare.kz/${locale}/catalog/${category}` },
-    };
-  } catch {
-    return { title: `Каталог | Suncar Healthcare` };
-  }
+  const t = await getTranslations({ locale, namespace: "catalog" });
+  const cat = await getCategoryBySlug(category, locale);
+  if (!cat) return {};
+  return {
+    title: cat.name,
+    description: t("category_meta", { name: cat.name ?? "" }),
+    alternates: {
+      canonical: `https://suncarhealthcare.kz/${locale}/catalog/${category}`,
+      languages: { "ru-KZ": `/ru/catalog/${category}`, "kk-KZ": `/kz/catalog/${category}`, en: `/en/catalog/${category}` },
+    },
+  };
 }
-
-const MOCK_CATEGORIES = [
-  { id: "1", slug: "kliniko-diagnosticheskaya", name: "Клинико-диагностическая лаборатория", parent_id: null, image_url: null, sort_order: 1, is_active: true, created_at: "" },
-  { id: "2", slug: "mikroskopy", name: "Микроскопы", parent_id: null, image_url: null, sort_order: 2, is_active: true, created_at: "" },
-  { id: "3", slug: "obshchelaboratornoe", name: "Общелабораторное оборудование", parent_id: null, image_url: null, sort_order: 3, is_active: true, created_at: "" },
-  { id: "4", slug: "reagenty", name: "Реагенты и красители", parent_id: null, image_url: null, sort_order: 4, is_active: true, created_at: "" },
-  { id: "5", slug: "veterinariya", name: "Ветеринария", parent_id: null, image_url: null, sort_order: 5, is_active: true, created_at: "" },
-  { id: "6", slug: "chistye-pomeshcheniya", name: "Чистые помещения", parent_id: null, image_url: null, sort_order: 6, is_active: true, created_at: "" },
-  { id: "7", slug: "laboratornaya-posuda", name: "Лабораторная посуда", parent_id: null, image_url: null, sort_order: 7, is_active: true, created_at: "" },
-  { id: "8", slug: "nebulayizery", name: "Небулайзеры", parent_id: null, image_url: null, sort_order: 8, is_active: true, created_at: "" },
-  { id: "9", slug: "tonomety", name: "Тонометры", parent_id: null, image_url: null, sort_order: 9, is_active: true, created_at: "" },
-  { id: "10", slug: "diagnostika-diabeta", name: "Диагностика диабета", parent_id: null, image_url: null, sort_order: 10, is_active: true, created_at: "" },
-  { id: "11", slug: "biokhimicheskaya-laboratoriya", name: "Биохимическая лаборатория", parent_id: null, image_url: null, sort_order: 11, is_active: true, created_at: "" },
-  { id: "12", slug: "sumki-kholodilniki", name: "Сумки-холодильники", parent_id: null, image_url: null, sort_order: 12, is_active: true, created_at: "" },
-];
-
-const MOCK_PRODUCTS = [
-  { id: "p1", slug: "analizator-1", name: "Гематологический анализатор BC-3000", category_id: "1", price: "По запросу", images: [], specs: [], features: [], is_featured: true, is_active: true, hits: 0, created_at: "" },
-  { id: "p2", slug: "analizator-2", name: "Анализатор мочи AU-410", category_id: "1", price: "По запросу", images: [], specs: [], features: [], is_featured: false, is_active: true, hits: 0, created_at: "" },
-  { id: "p3", slug: "analizator-3", name: "Коагулометр Sysmex CA-620", category_id: "1", price: "По запросу", images: [], specs: [], features: [], is_featured: false, is_active: true, hits: 0, created_at: "" },
-];
 
 export default async function CategoryPage({
   params,
@@ -71,20 +43,11 @@ export default async function CategoryPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale });
 
-  let categoryData: any = null;
-  let products: any[] = MOCK_PRODUCTS;
-
-  try {
-    categoryData = await getCategoryBySlug(category, locale);
-    if (categoryData) {
-      const fetched = await getProducts(categoryData.id, locale);
-      if (fetched.length > 0) products = fetched;
-    }
-  } catch {}
-
-  const mockCat = MOCK_CATEGORIES.find((c) => c.slug === category)
-    ?? CATEGORIES.find((c) => c.slug === category);
-  const catName = categoryData?.name ?? mockCat?.name ?? category;
+  const categoryData = await getCategoryBySlug(category, locale);
+  if (!categoryData) notFound();
+  const categories = await getCategories(locale);
+  const products = await getProducts(categoryData.id, locale);
+  const catName = categoryData.name ?? category;
 
   return (
     <>
@@ -101,7 +64,7 @@ export default async function CategoryPage({
             <div style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>
               {t("catalog.all_categories")}
             </div>
-            <CategoryTree categories={CATEGORIES as any} activeSlug={category} />
+            <CategoryTree categories={categories} activeSlug={category} />
           </aside>
 
           {/* Main */}
@@ -115,7 +78,7 @@ export default async function CategoryPage({
               </div>
             ) : (
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: 2 }}>
-                {products.map((product: any) => (
+                {products.map((product) => (
                   <ProductCard key={product.id} product={product} categorySlug={category} />
                 ))}
               </div>

@@ -55,7 +55,13 @@
     "no_products": "No products found",
     "load_more": "Load more",
     "pagination_prev": "Back",
-    "pagination_next": "Next"
+    "pagination_next": "Next",
+    "meta_description": "Catalogue of diagnostic and medical equipment from Suncar Healthcare in Kazakhstan.",
+    "category_meta": "{name}: supply, installation and service in Kazakhstan. Suncar Healthcare.",
+    "product_meta": "{name}. Supply and service across Kazakhstan. Suncar Healthcare.",
+    "view": "View",
+    "expand": "Expand",
+    "collapse": "Collapse"
   },
   "product": {
     "price_label": "Price",
@@ -68,7 +74,9 @@
     "related_title": "Related Products",
     "related_subtitle": "Other products from catalog",
     "more": "Learn more →",
-    "bestseller": "Bestseller"
+    "bestseller": "Bestseller",
+    "photo_placeholder": "Product photo",
+    "related_more": "From the same section"
   },
   "lead_form": {
     "title": "Request Commercial Proposal",

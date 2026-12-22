@@ -1,138 +1,67 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { getProductBySlug, getCategoryBySlug, getProducts, getAllCategorySlugs } from "@/lib/supabase/queries";
-import CATEGORIES from "@/data/categoryTree";
+import { getProductBySlug, getCategoryBySlug, getProducts } from "@/lib/supabase/queries";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import ProductGallery from "@/components/catalog/ProductGallery";
 import SpecsTable from "@/components/catalog/SpecsTable";
 import ProductCard from "@/components/catalog/ProductCard";
 import ProductActions from "@/components/catalog/ProductActions";
 
+type Params = Promise<{ locale: string; category: string; slug: string }>;
+
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-  const locales = routing.locales;
-  try {
-    const slugs = await getAllCategorySlugs();
-    return locales.flatMap((locale) =>
-      slugs.map((category) => ({ locale, category, slug: "placeholder" }))
-    );
-  } catch {
-    return [];
-  }
+  const products = await getProducts();
+  return routing.locales.flatMap((locale) =>
+    products.map((p) => ({ locale, category: p.category!.slug, slug: p.slug }))
+  );
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string; category: string; slug: string }>;
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale, category, slug } = await params;
   setRequestLocale(locale);
-  let product: any = null;
-  try {
-    product = await getProductBySlug(slug, locale);
-  } catch {}
-  const name = product?.name ?? MOCK_PRODUCT.name;
-  const description = product?.description ?? MOCK_PRODUCT.description;
+  const t = await getTranslations({ locale, namespace: "catalog" });
+  const product = await getProductBySlug(slug, locale);
+  if (!product) return {};
+  const name = product.name ?? slug;
+  const description = (product.description || t("product_meta", { name })).slice(0, 160);
+  const path = `/catalog/${category}/${slug}`;
   return {
     title: name,
-    description: description.slice(0, 160),
+    description,
     alternates: {
-      canonical: `https://suncarhealthcare.kz/${locale}/catalog/${category}/${slug}`,
-      languages: {
-        ru: `/ru/catalog/${category}/${slug}`,
-        kk: `/kz/catalog/${category}/${slug}`,
-        en: `/en/catalog/${category}/${slug}`,
-      },
+      canonical: `https://suncarhealthcare.kz/${locale}${path}`,
+      languages: { "ru-KZ": `/ru${path}`, "kk-KZ": `/kz${path}`, en: `/en${path}` },
     },
-    openGraph: {
-      title: name,
-      description: description.slice(0, 160),
-      images: product?.images?.[0] ? [product.images[0]] : [],
-    },
+    openGraph: { title: name, description, images: product.images.slice(0, 1) },
   };
 }
 
-const MOCK_CATEGORIES = [
-  { slug: "kliniko-diagnosticheskaya", name: "Клинико-диагностическая лаборатория" },
-  { slug: "mikroskopy", name: "Микроскопы" },
-  { slug: "obshchelaboratornoe", name: "Общелабораторное оборудование" },
-  { slug: "reagenty", name: "Реагенты и красители" },
-  { slug: "veterinariya", name: "Ветеринария" },
-  { slug: "chistye-pomeshcheniya", name: "Чистые помещения" },
-  { slug: "laboratornaya-posuda", name: "Лабораторная посуда" },
-  { slug: "nebulayizery", name: "Небулайзеры" },
-];
-
-const MOCK_PRODUCT = {
-  id: "p1",
-  slug: "analizator-1",
-  name: "Гематологический анализатор BC-3000",
-  description: "Полностью автоматический 3-дифференцированный гематологический анализатор для клинической лаборатории. Производительность 60 образцов в час. Совместим с международными стандартами контроля качества.",
-  category_id: "1",
-  price: "По запросу",
-  images: [],
-  specs: [
-    { key: "Производительность", value: "60 образцов/час" },
-    { key: "Объём образца", value: "9 мкл (цельная кровь)" },
-    { key: "Параметры", value: "21 параметр + 3-diff" },
-    { key: "Питание", value: "220V / 50Hz" },
-    { key: "Габариты", value: "360 × 430 × 370 мм" },
-    { key: "Страна производства", value: "Китай" },
-    { key: "Гарантия", value: "12 месяцев" },
-  ],
-  features: [
-    { title: "Высокая точность", text: "Использует метод лазерной дифракции. CV ≤ 1,5% для WBC и RBC." },
-    { title: "Простота эксплуатации", text: "Большой цветной сенсорный экран 10,4'. Автоматическая калибровка." },
-    { title: "Низкий расход реагентов", text: "Встроенная система рециркуляции. Экономия до 30% реагентов." },
-    { title: "Надёжность", text: "MTBF > 5000 часов. Сервисная поддержка на территории Казахстана." },
-  ],
-  is_featured: true,
-  is_active: true,
-  hits: 42,
-  created_at: "",
-};
-
-export default async function ProductPage({
-  params,
-}: {
-  params: Promise<{ locale: string; category: string; slug: string }>;
-}) {
+export default async function ProductPage({ params }: { params: Params }) {
   const { locale, category, slug } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale });
 
-  let product: any = MOCK_PRODUCT;
-  let categoryData: any = null;
-  let relatedProducts: any[] = [];
+  const product = await getProductBySlug(slug, locale);
+  const categoryData = await getCategoryBySlug(category, locale);
+  if (!product || !categoryData || product.category_id !== categoryData.id) notFound();
 
-  try {
-    const fetched = await getProductBySlug(slug, locale);
-    if (fetched) product = fetched;
-    categoryData = await getCategoryBySlug(category, locale);
-    const allProducts = await getProducts(product.category_id, locale);
-    relatedProducts = allProducts.filter((p: any) => p.slug !== slug).slice(0, 3);
-  } catch {}
-
-  const mockCat = MOCK_CATEGORIES.find((c) => c.slug === category)
-    ?? CATEGORIES.find((c) => c.slug === category);
-  const catName = categoryData?.name ?? mockCat?.name ?? category;
+  const relatedProducts = (await getProducts(product.category_id, locale))
+    .filter((p) => p.slug !== slug)
+    .slice(0, 3);
+  const catName = categoryData.name ?? category;
   const productName = product.name ?? slug;
 
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: productName,
-    description: product.description ?? "",
+    ...(product.description ? { description: product.description } : {}),
     url: `https://suncarhealthcare.kz/${locale}/catalog/${category}/${slug}`,
-    ...(product.images?.[0] ? { image: product.images } : {}),
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "KZT",
-      price: 0,
-      availability: "https://schema.org/InStock",
-      seller: { "@type": "Organization", name: "ТОО «Suncar Healthcare LTD»" },
-    },
+    ...(product.images[0] ? { image: product.images } : {}),
   };
 
   return (
@@ -175,7 +104,7 @@ export default async function ProductPage({
               {t("product.price_label")}
             </div>
             <div style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 26, fontWeight: 700, color: "var(--ink)" }}>
-              {product.price ?? t("product.price_default")}
+              {product.price || t("product.price_default")}
             </div>
             <div style={{ fontSize: 12, color: "var(--gray)", marginTop: 4 }}>{t("product.price_note")}</div>
           </div>
@@ -220,13 +149,13 @@ export default async function ProductPage({
         <section style={{ paddingTop: "80px", paddingBottom: "80px", background: "var(--silver)", borderTop: "1px solid var(--border)" }} className="px-5 md:px-14">
           <div style={{ maxWidth: 1400, margin: "0 auto" }}>
             <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--blue)", marginBottom: 10 }}>
-              {t("product.related_title")}
+              {t("product.related_more")}
             </div>
             <h2 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 28, fontWeight: 700, color: "var(--ink)", marginBottom: 40 }}>
-              {t("product.related_subtitle")}
+              {t("product.related_title")}
             </h2>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 2 }}>
-              {relatedProducts.map((p: any) => (
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 2 }}>
+              {relatedProducts.map((p) => (
                 <ProductCard key={p.id} product={p} categorySlug={category} />
               ))}
             </div>

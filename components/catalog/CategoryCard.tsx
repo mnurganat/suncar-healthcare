@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   ChevronRight, Brain, Activity, Heart, Stethoscope,
   Waves, Eye, Wind, Ear, Shield,
@@ -37,6 +37,7 @@ interface CategoryCardProps {
 
 export default function CategoryCard({ category }: CategoryCardProps) {
   const locale = useLocale();
+  const t = useTranslations("catalog");
   const Icon = SLUG_ICONS[category.slug] ?? Activity;
 
   return (
@@ -72,7 +73,7 @@ export default function CategoryCard({ category }: CategoryCardProps) {
         </div>
       )}
       <div style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 11, fontWeight: 700, color: "var(--accent)", letterSpacing: "0.06em", textTransform: "uppercase" }}>
-        Смотреть
+        {t("view")}
         <ChevronRight size={14} />
       </div>
     </Link>

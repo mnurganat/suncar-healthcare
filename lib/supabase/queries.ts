@@ -7,21 +7,12 @@ import type { Category, Product } from "@/types";
 import CATEGORIES_RAW from "@/data/categoryTree";
 import { SEED_PRODUCTS } from "@/data/seed-products";
 
-// ── helpers ─────────────────────────────────────────────────────────────────
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9а-яё\s-]/gi, "")
-    .replace(/\s+/g, "-");
-}
-
 // Build products array from seed data once
 const ALL_PRODUCTS: Product[] = SEED_PRODUCTS.map((p, i) => {
   const category = CATEGORIES_RAW.find((c) => c.slug === p.category_slug);
   return {
     id:          `prod-${String(i + 1).padStart(2, "0")}`,
-    slug:        slugify(p.name_ru),
+    slug:        p.slug,
     category_id: category?.id ?? "",
     price:       "",                       // "По запросу"
     images:      p.image_url ? [p.image_url] : [],
@@ -42,15 +33,18 @@ const ALL_PRODUCTS: Product[] = SEED_PRODUCTS.map((p, i) => {
 
 // ── Categories ───────────────────────────────────────────────────────────────
 
-export async function getCategories(_locale = "ru"): Promise<Category[]> {
-  return CATEGORIES_RAW.filter((c) => c.is_active).map((c) => ({
-    ...c,
-    name: c.name,
-  })) as Category[];
+function localizeCategory(c: (typeof CATEGORIES_RAW)[number], locale: string): Category {
+  const name = locale === "kz" ? c.name_kz : locale === "en" ? c.name_en : c.name;
+  return { ...c, name } as Category;
 }
 
-export async function getCategoryBySlug(slug: string, _locale = "ru"): Promise<Category | null> {
-  return (CATEGORIES_RAW.find((c) => c.slug === slug && c.is_active) as Category) ?? null;
+export async function getCategories(locale = "ru"): Promise<Category[]> {
+  return CATEGORIES_RAW.filter((c) => c.is_active).map((c) => localizeCategory(c, locale));
+}
+
+export async function getCategoryBySlug(slug: string, locale = "ru"): Promise<Category | null> {
+  const found = CATEGORIES_RAW.find((c) => c.slug === slug && c.is_active);
+  return found ? localizeCategory(found, locale) : null;
 }
 
 export async function getAllCategorySlugs(): Promise<string[]> {
@@ -92,14 +86,4 @@ export async function searchProducts(query: string, _locale = "ru"): Promise<Pro
         p.description?.toLowerCase().includes(q) ||
         (p as any).sku?.toLowerCase().includes(q))
   );
-}
-
-// ── SEO meta (static stub) ───────────────────────────────────────────────────
-
-export async function getSeoMeta(
-  _entityType: string,
-  _entityId: string,
-  _locale = "ru"
-) {
-  return null;
 }

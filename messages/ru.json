@@ -57,7 +57,13 @@
     "no_products": "Товары не найдены",
     "load_more": "Загрузить ещё",
     "pagination_prev": "Назад",
-    "pagination_next": "Далее"
+    "pagination_next": "Далее",
+    "meta_description": "Каталог диагностического и медицинского оборудования Suncar Healthcare в Казахстане.",
+    "category_meta": "{name}: поставка, монтаж и сервис в Казахстане. Suncar Healthcare.",
+    "product_meta": "{name}. Поставка и сервис по Казахстану. Suncar Healthcare.",
+    "view": "Смотреть",
+    "expand": "Развернуть",
+    "collapse": "Свернуть"
   },
   "product": {
     "price_label": "Стоимость",
@@ -70,7 +76,9 @@
     "related_title": "Похожие товары",
     "related_subtitle": "Другие товары из каталога",
     "more": "Подробнее →",
-    "bestseller": "Хит продаж"
+    "bestseller": "Хит продаж",
+    "photo_placeholder": "Фото товара",
+    "related_more": "Из того же раздела"
   },
   "lead_form": {
     "title": "Запросить коммерческое предложение",

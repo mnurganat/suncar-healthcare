@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 interface ProductGalleryProps {
   images: string[];
@@ -10,6 +11,7 @@ interface ProductGalleryProps {
 
 export default function ProductGallery({ images, name }: ProductGalleryProps) {
   const [active, setActive] = useState(0);
+  const t = useTranslations("product");
 
   return (
     <div style={{ background: "var(--silver)", display: "flex", flexDirection: "column", height: "100%" }}>
@@ -27,7 +29,7 @@ export default function ProductGallery({ images, name }: ProductGalleryProps) {
             <svg width="72" height="72" viewBox="0 0 24 24" fill="currentColor" style={{ opacity: 0.15, color: "var(--gray)" }}>
               <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
             </svg>
-            <span style={{ fontSize: 12, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--gray)" }}>Фото товара</span>
+            <span style={{ fontSize: 12, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--gray)" }}>{t("photo_placeholder")}</span>
           </>
         )}
       </div>
