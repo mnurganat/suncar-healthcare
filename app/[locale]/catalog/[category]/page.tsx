@@ -56,7 +56,11 @@ export default async function CategoryPage({
         ]}
       />
       <div style={{ maxWidth: 1400, margin: "0 auto", paddingTop: "60px", paddingBottom: "60px" }} className="px-5 md:px-14">
-        <div style={{ display: "grid", gridTemplateColumns: "280px 1fr", gap: 40, alignItems: "start" }} className="catalog-layout">
+        <details className="catalog-mobile">
+          <summary>{t("catalog.all_categories")}</summary>
+          <CategoryTree categories={categories} activeSlug={category} />
+        </details>
+        <div className="catalog-layout">
           {/* Sidebar */}
           <aside>
             <div style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>

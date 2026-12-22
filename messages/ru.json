@@ -46,7 +46,7 @@
     "cta": "Смотреть каталог",
     "since": "Алматы, работаем с 2018 года",
     "directions_title": "Направления диагностики",
-    "directions_sub": "{categories} разделов, {products} позиций в каталоге",
+    "directions_sub": "Разделов: {categories}, позиций в каталоге: {products}",
     "positions": "{count, plural, =0 {по запросу} one {# позиция} few {# позиции} other {# позиций}}",
     "featured_title": "Оборудование из каталога",
     "steps_title": "От запроса до сервиса",

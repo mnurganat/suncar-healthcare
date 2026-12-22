@@ -48,7 +48,11 @@ export default async function CatalogPage({
           {t("home.directions_sub", { categories: categories.length, products: (await getProducts()).length })}
         </p>
 
-        <div style={{ display: "grid", gridTemplateColumns: "280px 1fr", gap: 40 }} className="catalog-layout">
+        <details className="catalog-mobile">
+          <summary>{t("catalog.all_categories")}</summary>
+          <CategoryTree categories={categories} />
+        </details>
+        <div className="catalog-layout">
           <aside>
             <div style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>
               {t("catalog.all_categories")}

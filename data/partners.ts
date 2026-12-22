@@ -3,8 +3,8 @@ const CDN = "https://suncarhealthcare.kz/wp-content/uploads/2021/10";
 
 export const PARTNERS = [
   { name: "Neurosoft", country: "ru", area: "neuro", url: "https://neurosoft.ru", logo: `${CDN}/logo-neurosoft.jpg` },
-  { name: "Спектромед", country: "ru", area: "diagnostic", url: "", logo: "" },
-  { name: "Петр Телегин", country: "ru", area: "devices", url: "", logo: "" },
+  { name: "Спектромед", latin: "Spectromed", country: "ru", area: "diagnostic", url: "", logo: "" },
+  { name: "Петр Телегин", latin: "Petr Telegin", country: "ru", area: "devices", url: "", logo: "" },
   { name: "FIAB", country: "it", area: "cardio", url: "", logo: `${CDN}/logo-fiab.jpg` },
   { name: "Medicraft", country: "tr", area: "systems", url: "", logo: `${CDN}/logo-medicraft.jpg` },
   { name: "Erenler", country: "tr", area: "devices", url: "", logo: `${CDN}/logo-erenler.jpg` },

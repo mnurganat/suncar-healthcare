@@ -46,7 +46,7 @@
     "cta": "Browse the catalogue",
     "since": "Almaty, working since 2018",
     "directions_title": "Diagnostic fields",
-    "directions_sub": "{categories} sections, {products} items in the catalogue",
+    "directions_sub": "Sections: {categories}, catalogue items: {products}",
     "positions": "{count, plural, =0 {on request} one {# item} other {# items}}",
     "featured_title": "From the catalogue",
     "steps_title": "From enquiry to service",

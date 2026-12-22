@@ -1,4 +1,4 @@
-// Root layout — intentionally minimal.
+// Root layout: intentionally minimal.
 // All rendering happens in app/[locale]/layout.tsx
 export default function RootLayout({
   children,

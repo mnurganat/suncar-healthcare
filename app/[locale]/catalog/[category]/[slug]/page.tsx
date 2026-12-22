@@ -76,14 +76,14 @@ export default async function ProductPage({ params }: { params: Params }) {
         ]}
       />
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", minHeight: "calc(100vh - 120px)" }} className="product-layout">
-        {/* Gallery — sticky left column */}
-        <div style={{ position: "sticky", top: 72, height: "calc(100vh - 72px)" }}>
+      <div className="product-layout">
+        {/* Gallery: sticky left column */}
+        <div className="product-media">
           <ProductGallery images={product.images ?? []} name={productName} />
         </div>
 
-        {/* Info — scrollable right column */}
-        <div style={{ padding: "56px", overflowY: "auto" }} className="px-5 md:px-14">
+        {/* Info: scrollable right column */}
+        <div className="product-info">
           <div style={{ fontSize: 10, fontWeight: 700, color: "var(--blue)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 14 }}>
             {catName}
           </div>

@@ -46,7 +46,7 @@
     "cta": "Каталогты қарау",
     "since": "Алматы, 2018 жылдан бері жұмыс істейміз",
     "directions_title": "Диагностика бағыттары",
-    "directions_sub": "Каталогта {categories} бөлім, {products} атау",
+    "directions_sub": "Бөлімдер: {categories}, каталогтағы атаулар: {products}",
     "positions": "{count, plural, =0 {сұраныс бойынша} other {# атау}}",
     "featured_title": "Каталогтағы жабдықтар",
     "steps_title": "Сұраныстан сервиске дейін",

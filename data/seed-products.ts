@@ -1,5 +1,5 @@
 /**
- * Seed data — 195 продуктов из дампа suncarhealthcare.kz
+ * Seed data: 193 продукта из дампа suncarhealthcare.kz
  * Автоматически извлечено из SQL-дампа wp_yoast_indexable + wp_postmeta
  */
 
@@ -1598,7 +1598,7 @@ export const SEED_PRODUCTS = [
   {
     sku: '894705',
     slug: 'elektrod-dlya-registracii-reokardiografii-po-kubicheku-mdash-ruletka-shejnaya',
-    name_ru: 'Электрод для регистрации реокардиографии по Кубичеку— рулетка «шейная»',
+    name_ru: 'Электрод для регистрации реокардиографии по Кубичеку; рулетка «шейная»',
     description_ru: '',
     category_slug: 'reo',
     image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-reokardiografii-po-Kubichekumdash-ruletka-shejnaya.jpg',

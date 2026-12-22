@@ -46,7 +46,7 @@ export default async function SearchPage({
         )}
 
         {!q ? (
-          /* Empty state — show categories */
+          /* Empty state: show categories */
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 16, padding: "40px 0 32px" }}>
               <Search size={32} style={{ color: "var(--blue)", flexShrink: 0 }} />
@@ -77,7 +77,7 @@ export default async function SearchPage({
             </div>
           </div>
         ) : results.length === 0 ? (
-          /* No results — show categories as suggestions */
+          /* No results: show categories as suggestions */
           <div>
             <div style={{ padding: "40px 0 32px" }}>
               <p style={{ fontSize: 18, fontWeight: 700, color: "var(--ink)", marginBottom: 8 }}>{t("search.no_results")}</p>

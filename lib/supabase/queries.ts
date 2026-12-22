@@ -1,6 +1,6 @@
 /**
- * Data layer — static files, no external database needed.
- * All data lives in /data/*.ts — fast, free, zero dependencies.
+ * Data layer: static files, no external database needed.
+ * All data lives in /data/*.ts: fast, free, zero dependencies.
  * For leads (contact form) we send email via Resend API.
  */
 import type { Category, Product } from "@/types";
