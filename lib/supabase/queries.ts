@@ -6,6 +6,7 @@
 import type { Category, Product } from "@/types";
 import CATEGORIES_RAW from "@/data/categoryTree";
 import { SEED_PRODUCTS } from "@/data/seed-products";
+import { PRODUCT_NAMES } from "@/data/product-names";
 
 // Build products array from seed data once
 const ALL_PRODUCTS: Product[] = SEED_PRODUCTS.map((p, i) => {
@@ -53,37 +54,34 @@ export async function getAllCategorySlugs(): Promise<string[]> {
 
 // ── Products ─────────────────────────────────────────────────────────────────
 
-export async function getProducts(categoryId?: string, _locale = "ru"): Promise<Product[]> {
-  const active = ALL_PRODUCTS.filter((p) => p.is_active);
-  if (!categoryId) return active;
-  return active.filter((p) => p.category_id === categoryId);
+function localizeProduct(p: Product, locale: string): Product {
+  const name = locale === "kz" || locale === "en" ? PRODUCT_NAMES[p.slug]?.[locale] : undefined;
+  const category = p.category && localizeCategory(p.category as (typeof CATEGORIES_RAW)[number], locale);
+  return { ...p, name: name ?? p.name, category };
 }
 
-export async function getProductsByCategory(categorySlug: string, _locale = "ru"): Promise<Product[]> {
-  const cat = CATEGORIES_RAW.find((c) => c.slug === categorySlug);
-  if (!cat) return [];
-  return ALL_PRODUCTS.filter((p) => p.is_active && p.category_id === cat.id);
+const active = () => ALL_PRODUCTS.filter((p) => p.is_active);
+
+export async function getProducts(categoryId?: string, locale = "ru"): Promise<Product[]> {
+  return active()
+    .filter((p) => !categoryId || p.category_id === categoryId)
+    .map((p) => localizeProduct(p, locale));
 }
 
-export async function getProductBySlug(slug: string, _locale = "ru"): Promise<Product | null> {
-  return ALL_PRODUCTS.find((p) => p.slug === slug && p.is_active) ?? null;
+export async function getProductBySlug(slug: string, locale = "ru"): Promise<Product | null> {
+  const found = active().find((p) => p.slug === slug);
+  return found ? localizeProduct(found, locale) : null;
 }
 
-export async function getFeaturedProducts(_locale = "ru", limit = 6): Promise<Product[]> {
-  return ALL_PRODUCTS.filter((p) => p.is_featured && p.is_active).slice(0, limit);
+export async function getFeaturedProducts(locale = "ru", limit = 6): Promise<Product[]> {
+  return active().filter((p) => p.is_featured).slice(0, limit).map((p) => localizeProduct(p, locale));
 }
 
-export async function getAllProductSlugs(): Promise<string[]> {
-  return ALL_PRODUCTS.filter((p) => p.is_active).map((p) => p.slug);
-}
-
-export async function searchProducts(query: string, _locale = "ru"): Promise<Product[]> {
+export async function searchProducts(query: string, locale = "ru"): Promise<Product[]> {
   const q = query.toLowerCase();
-  return ALL_PRODUCTS.filter(
-    (p) =>
-      p.is_active &&
-      (p.name?.toLowerCase().includes(q) ||
-        p.description?.toLowerCase().includes(q) ||
-        (p as any).sku?.toLowerCase().includes(q))
-  );
+  return active()
+    .map((p) => localizeProduct(p, locale))
+    .filter((p) =>
+      [p.name, p.description, (p as Product & { sku?: string }).sku].some((v) => v?.toLowerCase().includes(q))
+    );
 }
