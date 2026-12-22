@@ -5,15 +5,13 @@ import { useTranslations } from "next-intl";
 import { Phone, FileText } from "lucide-react";
 import Modal from "@/components/ui/Modal";
 import LeadForm from "@/components/forms/LeadForm";
-import CallbackForm from "@/components/forms/CallbackForm";
 
 interface ProductActionsProps {
   productId: string;
   productName: string;
-  locale: string;
 }
 
-export default function ProductActions({ productId, productName, locale }: ProductActionsProps) {
+export default function ProductActions({ productId, productName }: ProductActionsProps) {
   const t = useTranslations("product");
   const tLead = useTranslations("lead_form");
   const tCallback = useTranslations("callback_form");
@@ -34,11 +32,11 @@ export default function ProductActions({ productId, productName, locale }: Produ
       </div>
 
       <Modal open={leadOpen} onClose={() => setLeadOpen(false)} title={tLead("title")}>
-        <LeadForm productId={productId} productName={productName} onSuccess={() => setLeadOpen(false)} />
+        <LeadForm productId={productId} productName={productName} />
       </Modal>
 
       <Modal open={callbackOpen} onClose={() => setCallbackOpen(false)} title={tCallback("title")}>
-        <CallbackForm onSuccess={() => setCallbackOpen(false)} />
+        <LeadForm short productId={productId} productName={productName} />
       </Modal>
     </>
   );

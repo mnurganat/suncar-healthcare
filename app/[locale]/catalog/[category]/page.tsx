@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getCategories, getCategoryBySlug, getProducts, getAllCategorySlugs } from "@/lib/supabase/queries";
+import { alternates } from "@/lib/seo";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import ProductCard from "@/components/catalog/ProductCard";
 import CategoryTree from "@/components/catalog/CategoryTree";
@@ -27,10 +28,7 @@ export async function generateMetadata({
   return {
     title: cat.name,
     description: t("category_meta", { name: cat.name ?? "" }),
-    alternates: {
-      canonical: `https://suncarhealthcare.kz/${locale}/catalog/${category}`,
-      languages: { "ru-KZ": `/ru/catalog/${category}`, "kk-KZ": `/kz/catalog/${category}`, en: `/en/catalog/${category}` },
-    },
+    alternates: alternates(locale, `/catalog/${category}`),
   };
 }
 
@@ -69,7 +67,7 @@ export default async function CategoryPage({
 
           {/* Main */}
           <div>
-            <h1 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: "clamp(24px, 3vw, 40px)", fontWeight: 700, color: "var(--ink)", marginBottom: 32 }}>
+            <h1 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: "clamp(24px, 3vw, 40px)", fontWeight: 700, color: "var(--ink)", marginBottom: 32 }}>
               {catName}
             </h1>
             {products.length === 0 ? (

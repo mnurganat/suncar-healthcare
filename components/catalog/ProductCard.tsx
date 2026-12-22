@@ -41,7 +41,7 @@ export default function ProductCard({ product, categorySlug }: ProductCardProps)
           </svg>
         )}
         {product.is_featured && (
-          <div style={{ position: "absolute", top: 12, left: 12, background: "var(--blue)", color: "white", fontSize: 10, fontWeight: 700, padding: "4px 10px", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+          <div style={{ position: "absolute", top: 12, left: 12, background: "var(--accent)", color: "var(--ink)", fontSize: 12, fontWeight: 700, padding: "4px 10px", letterSpacing: "0.06em", textTransform: "uppercase" }}>
             {t("bestseller")}
           </div>
         )}

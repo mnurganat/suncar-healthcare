@@ -20,8 +20,7 @@ function urls(
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  let categorySlugs: string[];
-  categorySlugs = await getAllCategorySlugs();
+  const categorySlugs = await getAllCategorySlugs();
   const products = await getProducts();
 
   return [
@@ -30,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...urls("/about", 0.7, "monthly"),
     ...urls("/services", 0.7, "monthly"),
     ...urls("/news", 0.8, "weekly"),
+    ...urls("/privacy", 0.2, "yearly"),
     ...urls("/contacts", 0.6, "monthly"),
     ...urls("/partners", 0.7, "monthly"),
     ...categorySlugs.flatMap((slug) => urls(`/catalog/${slug}`, 0.8, "weekly")),

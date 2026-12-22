@@ -72,7 +72,7 @@ export default function CategoryCard({ category }: CategoryCardProps) {
           {category.description}
         </div>
       )}
-      <div style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 11, fontWeight: 700, color: "var(--accent)", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 11, fontWeight: 700, color: "var(--accent-text)", letterSpacing: "0.06em", textTransform: "uppercase" }}>
         {t("view")}
         <ChevronRight size={14} />
       </div>

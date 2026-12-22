@@ -2,9 +2,11 @@
 
 import { useState, useEffect } from "react";
 import { ChevronUp } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 export default function ScrollToTop() {
   const [visible, setVisible] = useState(false);
+  const t = useTranslations("common");
 
   useEffect(() => {
     const handler = () => setVisible(window.scrollY > 300);
@@ -17,11 +19,11 @@ export default function ScrollToTop() {
   return (
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      aria-label="Наверх"
+      aria-label={t("to_top")}
       style={{
         position: "fixed",
-        bottom: 100,
-        right: 24,
+        bottom: 84,
+        right: 20,
         zIndex: 90,
         width: 44,
         height: 44,

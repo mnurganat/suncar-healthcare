@@ -25,11 +25,11 @@ const ALL_PRODUCTS: Product[] = SEED_PRODUCTS.map((p, i) => {
     created_at:  "",
     name:        p.name_ru,
     description: p.description_ru ?? "",
-    category:    category as any,
+    category:    category as Product["category"],
     // extra fields from seed
-    sku:         (p as any).sku ?? "",
-    manufacturer:(p as any).manufacturer_ru ?? "",
-  } as any;
+    sku:         p.sku ?? "",
+    
+  } as Product & { sku: string };
 });
 
 // ── Categories ───────────────────────────────────────────────────────────────

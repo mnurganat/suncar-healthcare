@@ -57,6 +57,9 @@ create table if not exists leads (
   message      text,
   product_id   text,
   product_name text,
+  company      text,
+  end_user     text,
+  consent_at   timestamptz,
   status       text default 'new',  -- 'new' | 'in_progress' | 'done'
   created_at   timestamptz default now()
 );
@@ -100,3 +103,8 @@ end $$;
 insert into storage.buckets (id, name, public)
 values ('products', 'products', true)
 on conflict (id) do nothing;
+
+-- Если таблица leads уже есть, добавить только новые колонки (это безопасно повторять):
+-- alter table leads add column if not exists company text;
+-- alter table leads add column if not exists end_user text;
+-- alter table leads add column if not exists consent_at timestamptz;

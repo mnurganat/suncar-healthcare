@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getProductBySlug, getCategoryBySlug, getProducts } from "@/lib/supabase/queries";
+import { alternates } from "@/lib/seo";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import ProductGallery from "@/components/catalog/ProductGallery";
 import SpecsTable from "@/components/catalog/SpecsTable";
@@ -32,10 +33,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: name,
     description,
-    alternates: {
-      canonical: `https://suncarhealthcare.kz/${locale}${path}`,
-      languages: { "ru-KZ": `/ru${path}`, "kk-KZ": `/kz${path}`, en: `/en${path}` },
-    },
+    alternates: alternates(locale, path),
     openGraph: { title: name, description, images: product.images.slice(0, 1) },
   };
 }
@@ -89,7 +87,7 @@ export default async function ProductPage({ params }: { params: Params }) {
           <div style={{ fontSize: 10, fontWeight: 700, color: "var(--blue)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 14 }}>
             {catName}
           </div>
-          <h1 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: "clamp(28px, 3vw, 42px)", fontWeight: 700, color: "var(--ink)", lineHeight: 1.15, marginBottom: 20, letterSpacing: "-0.01em" }}>
+          <h1 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: "clamp(28px, 3vw, 42px)", fontWeight: 700, color: "var(--ink)", lineHeight: 1.15, marginBottom: 20, letterSpacing: "-0.01em" }}>
             {productName}
           </h1>
           {product.description && (
@@ -103,7 +101,7 @@ export default async function ProductPage({ params }: { params: Params }) {
             <div style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 6 }}>
               {t("product.price_label")}
             </div>
-            <div style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 26, fontWeight: 700, color: "var(--ink)" }}>
+            <div style={{ fontFamily: "var(--font-head), sans-serif", fontSize: 26, fontWeight: 700, color: "var(--ink)" }}>
               {product.price || t("product.price_default")}
             </div>
             <div style={{ fontSize: 12, color: "var(--gray)", marginTop: 4 }}>{t("product.price_note")}</div>
@@ -113,7 +111,6 @@ export default async function ProductPage({ params }: { params: Params }) {
           <ProductActions
             productId={product.id}
             productName={productName}
-            locale={locale}
           />
 
           {/* Specs */}
@@ -126,10 +123,10 @@ export default async function ProductPage({ params }: { params: Params }) {
           {/* Features */}
           {product.features?.length > 0 && (
             <div style={{ marginTop: 48, paddingTop: 48, borderTop: "1px solid var(--border)" }}>
-              <h2 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 22, fontWeight: 700, color: "var(--ink)", marginBottom: 24 }}>
+              <h2 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: 22, fontWeight: 700, color: "var(--ink)", marginBottom: 24 }}>
                 {t("product.features_title")}
               </h2>
-              {product.features.map((f: any, i: number) => (
+              {product.features.map((f, i) => (
                 <div key={i} style={{ display: "flex", gap: 16, alignItems: "flex-start", padding: "16px 0", borderBottom: "1px solid var(--border)" }}>
                   <div style={{ width: 28, height: 28, background: "var(--blue)", color: "white", fontSize: 11, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                     {i + 1}
@@ -151,7 +148,7 @@ export default async function ProductPage({ params }: { params: Params }) {
             <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--blue)", marginBottom: 10 }}>
               {t("product.related_more")}
             </div>
-            <h2 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 28, fontWeight: 700, color: "var(--ink)", marginBottom: 40 }}>
+            <h2 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: 28, fontWeight: 700, color: "var(--ink)", marginBottom: 40 }}>
               {t("product.related_title")}
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 2 }}>

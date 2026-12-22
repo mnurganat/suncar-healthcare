@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { X } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 interface ModalProps {
   open: boolean;
@@ -11,6 +12,7 @@ interface ModalProps {
 }
 
 export default function Modal({ open, onClose, title, children }: ModalProps) {
+  const t = useTranslations("common");
   useEffect(() => {
     if (open) {
       document.body.style.overflow = "hidden";
@@ -48,11 +50,12 @@ export default function Modal({ open, onClose, title, children }: ModalProps) {
       >
         {title && (
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "24px 28px 0" }}>
-            <h2 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 22, fontWeight: 700, color: "var(--ink)" }}>
+            <h2 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: 22, fontWeight: 700, color: "var(--ink)" }}>
               {title}
             </h2>
             <button
               onClick={onClose}
+              aria-label={t("close")}
               style={{ background: "none", border: "none", cursor: "pointer", color: "var(--gray)", padding: 4 }}
             >
               <X size={20} />
