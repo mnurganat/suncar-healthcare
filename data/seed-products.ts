@@ -11,7 +11,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Анализ ходьбы',
     description_ru: '',
     category_slug: 'biomehanika',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Analiz-hodby-41.png',
+    image_url: '/media/analiz-hodby-41.png',
     is_featured: true,
   },
   // ── BIOMEHANIKA ──────────────────────────────
@@ -21,7 +21,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Беговая дорожка серии ReaTerra',
     description_ru: '',
     category_slug: 'biomehanika',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Begovaya-dorozhka-serii-ReaTerra1.png',
+    image_url: '/media/begovaya-dorozhka-serii-reaterra1.png',
     is_featured: false,
   },
   // ── BIOMEHANIKA ──────────────────────────────
@@ -31,7 +31,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Лицензия на использование программы для ЭВМ «Стэдис» с дополнительным модулем «Реабилитация»',
     description_ru: '',
     category_slug: 'biomehanika',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Licenziya-na-ispolzovanie-programmy-dlya-EVM-Stedis-s-dopolnitelnym-modulem-Reabilitaciya1.png',
+    image_url: '/media/licenziya-na-ispolzovanie-programmy-dlya-evm-stedis-s-dopolnitelnym-modulem-reabilitaciya1.png',
     is_featured: false,
   },
   // ── BIOMEHANIKA ──────────────────────────────
@@ -41,7 +41,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Система разгрузки ReaTerra',
     description_ru: '',
     category_slug: 'biomehanika',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Sistema-razgruzki-ReaTerra1.png',
+    image_url: '/media/sistema-razgruzki-reaterra1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -51,7 +51,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'BrainLoc 6.0',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/BrainLoc-6.0.png',
+    image_url: '/media/brainloc-6-0.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -61,7 +61,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель для подключения мостикового или ушного электрода ЭЭГ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof-2.jpg',
+    image_url: '/media/kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof-2.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -71,7 +71,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-1',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-1-1.png',
+    image_url: '/media/nejron-spektr-1-1.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -81,7 +81,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-1/БОС',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-BOS-1.jpg',
+    image_url: '/media/nejron-spektr-bos-1.jpg',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -91,7 +91,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-2',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-2-1.png',
+    image_url: '/media/nejron-spektr-2-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -101,7 +101,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-3',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-3-1.png',
+    image_url: '/media/nejron-spektr-3-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -111,7 +111,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-4',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-4-1-1.png',
+    image_url: '/media/nejron-spektr-4-1-1.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -121,7 +121,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-4/П',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-4P-1.png',
+    image_url: '/media/nejron-spektr-4p-1.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -131,7 +131,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-5',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-5-1-1.png',
+    image_url: '/media/nejron-spektr-5-1-1.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -141,7 +141,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-62',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-62-1.png',
+    image_url: '/media/nejron-spektr-62-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -151,7 +151,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-63',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-63-1.png',
+    image_url: '/media/nejron-spektr-63-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -161,7 +161,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-64',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-64-1.png',
+    image_url: '/media/nejron-spektr-64-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -171,7 +171,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-65',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-65-1.png',
+    image_url: '/media/nejron-spektr-65-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -181,7 +181,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-БОС',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-BOS-1.png',
+    image_url: '/media/nejron-spektr-bos-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -191,7 +191,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-Видео',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-Video.png',
+    image_url: '/media/nejron-spektr-video.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -201,7 +201,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-ДВП',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-DVP.png',
+    image_url: '/media/nejron-spektr-dvp.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -211,7 +211,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-КВП',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-KVP.png',
+    image_url: '/media/nejron-spektr-kvp.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -221,7 +221,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-МЦФ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-MCF.png',
+    image_url: '/media/nejron-spektr-mcf.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -231,7 +231,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-ПСГ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-PSG.png',
+    image_url: '/media/nejron-spektr-psg.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -241,7 +241,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-СМ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-sm-1.png',
+    image_url: '/media/nejron-spektr-sm-1.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -251,7 +251,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-ЭМГ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-EMG.png',
+    image_url: '/media/nejron-spektr-emg.png',
     is_featured: true,
   },
   // ── EEG ──────────────────────────────
@@ -261,7 +261,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-Ритм/ЭЭГ',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-Spektr-Ritm-EEG.png',
+    image_url: '/media/poli-spektr-ritm-eeg.png',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -271,7 +271,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Стойка напольная «СН-3»',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Stojka-napolnaya-SN-3.jpg',
+    image_url: '/media/stojka-napolnaya-sn-3.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -281,7 +281,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Стойка напольная СН-7',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Stojka-napolnaya-SN-7.jpg',
+    image_url: '/media/stojka-napolnaya-sn-7.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -291,7 +291,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Фотостимулятор светодиодный «ФС-1»',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Fotostimulyator-svetodiodnyj-FS-1.jpg',
+    image_url: '/media/fotostimulyator-svetodiodnyj-fs-1.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -301,7 +301,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Фотостимулятор светодиодный «ФС-2»',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Fotostimulyator-svetodiodnyj-FS-2.jpg',
+    image_url: '/media/fotostimulyator-svetodiodnyj-fs-2.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -311,7 +311,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Шлем для крепления электродов ЭЭГ (взрослый)',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Shlem-dlya-krepleniya-elektrodov-EEG-vzroslyj.jpg',
+    image_url: '/media/shlem-dlya-krepleniya-elektrodov-eeg-vzroslyj.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -321,7 +321,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Шлем для крепления электродов ЭЭГ (детский)',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Shlem-dlya-krepleniya-elektrodov-EEG-detskij.jpg',
+    image_url: '/media/shlem-dlya-krepleniya-elektrodov-eeg-detskij.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -331,7 +331,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭЭГ мостиковый',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EEG-mostikovyj.jpg',
+    image_url: '/media/elektrod-eeg-mostikovyj.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -341,7 +341,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭЭГ ушной чашечковый с кабелем отведения',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EEG-ushnoj-chashechkovyj-s-kabelem-otvedeniya.jpg',
+    image_url: '/media/elektrod-eeg-ushnoj-chashechkovyj-s-kabelem-otvedeniya.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -351,7 +351,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭЭГ чашечковый с кабелем отведения',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EEG-chashechkovyj-s-kabelem-otvedeniya.jpg',
+    image_url: '/media/elektrod-eeg-chashechkovyj-s-kabelem-otvedeniya.jpg',
     is_featured: false,
   },
   // ── EEG ──────────────────────────────
@@ -361,7 +361,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электродная система MCScap-Sleep',
     description_ru: '',
     category_slug: 'eeg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrodnaya-sistema-MCScap-Sleep.jpg',
+    image_url: '/media/elektrodnaya-sistema-mcscap-sleep.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -371,7 +371,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Адаптер для подключения одноразовых электродов с коннектором «кнопка»',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Adapter-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-knopka.jpg',
+    image_url: '/media/adapter-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-knopka.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -381,7 +381,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'БиПиЛАБ Комби P2/3',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/Bipilab-ekg-1.png',
+    image_url: '/media/bipilab-ekg-1.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -391,7 +391,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик артериального пульса ДАП-1 с кабелем и лентой',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-arterialnogo-pulsa-DAP-1-s-kabelem-i-lentoj.jpg',
+    image_url: '/media/datchik-arterialnogo-pulsa-dap-1-s-kabelem-i-lentoj.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -401,7 +401,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик дыхания термисторный ДДТ-9-09',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-dyhaniya-termistornyj-DDT-10-25.jpg',
+    image_url: '/media/datchik-dyhaniya-termistornyj-ddt-10-25.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -411,7 +411,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Жидкость электродная контактная высокопроводящая «Униспрей» 1 кг',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/unisprej-1000.jpg',
+    image_url: '/media/unisprej-1000.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -421,7 +421,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Жидкость электродная контактная высокопроводящая «Униспрей» 200 г.',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-Unisprej-200-g..jpg',
+    image_url: '/media/zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-unisprej-200-g.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -431,7 +431,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведений ЭКГ 2-канальный',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedenij-EKG-2-kanalnyj.jpg',
+    image_url: '/media/kabel-otvedenij-ekg-2-kanalnyj.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -441,7 +441,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведений ЭКГ 3-канальный',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedenij-EKG-3-kanalnyj.jpg',
+    image_url: '/media/kabel-otvedenij-ekg-3-kanalnyj.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -451,7 +451,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведений для подключения многоразовых электродов ЭКГ для «Поли-Спектр»',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedenij-dlya-podkljucheniya-mnogorazovyh-elektrodov-EKG-dlya-Poli-Spektr.jpg',
+    image_url: '/media/kabel-otvedenij-dlya-podkljucheniya-mnogorazovyh-elektrodov-ekg-dlya-poli-spektr.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -461,7 +461,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель связи USB',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-svyazi-USB-dlya-poli-spektr-sm.jpg',
+    image_url: '/media/kabel-svyazi-usb-dlya-poli-spektr-sm.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -471,7 +471,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Комплект электродов для нагрузочного тестирования',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Komplekt-elektrodov-dlya-nagruzochnogo-testirovaniya.jpg',
+    image_url: '/media/komplekt-elektrodov-dlya-nagruzochnogo-testirovaniya.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -481,7 +481,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Монитор артериального давления «БиПиЛАБ»',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Bipilab-2.png',
+    image_url: '/media/bipilab-2.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -491,7 +491,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-8/EX',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-8EX-2.png',
+    image_url: '/media/poli-spektr-8ex-2.png',
     is_featured: true,
   },
   // ── EKG ──────────────────────────────
@@ -501,7 +501,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-8/Е',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-8E.png',
+    image_url: '/media/poli-spektr-8e.png',
     is_featured: true,
   },
   // ── EKG ──────────────────────────────
@@ -511,7 +511,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-Mobile',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-mobile.png',
+    image_url: '/media/poli-spektr-mobile.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -521,7 +521,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-QT',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-QT.png',
+    image_url: '/media/poli-spektr-qt.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -531,7 +531,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-ВР',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-VR.png',
+    image_url: '/media/poli-spektr-vr.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -541,7 +541,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-Ритм',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-ritm.png',
+    image_url: '/media/poli-spektr-ritm.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -551,7 +551,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-СМ',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-SM-1.png',
+    image_url: '/media/poli-spektr-sm-1.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -561,7 +561,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-СМ.NET',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-net.png',
+    image_url: '/media/poli-spektr-net.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -571,7 +571,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-СРПВ',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-srpv.png',
+    image_url: '/media/poli-spektr-srpv.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -581,7 +581,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр-Эрго',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-net.png',
+    image_url: '/media/poli-spektr-net.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -591,7 +591,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Поли-Спектр.NET/Анализ',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Poli-spektr-QT.png',
+    image_url: '/media/poli-spektr-qt.png',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -601,7 +601,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭКГ грудной многоразовый',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EKG-grudnoj-mnogorazovyj.jpg',
+    image_url: '/media/elektrod-ekg-grudnoj-mnogorazovyj.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -611,7 +611,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭКГ многоразовый прижимной на конечность (для взрослых)',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EKG-mnogorazovyj-prizhimnoj-na-konechnost-dlya-vzroslyh.jpg',
+    image_url: '/media/elektrod-ekg-mnogorazovyj-prizhimnoj-na-konechnost-dlya-vzroslyh.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -621,7 +621,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭКГ одноразовый F9060',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/05/F9060-2.jpg',
+    image_url: '/media/f9060-2.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -631,7 +631,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭКГ одноразовый F9079',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/12/odnorazovye-elektrody-EKG-F9079.jpg',
+    image_url: '/media/odnorazovye-elektrody-ekg-f9079.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -641,7 +641,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электродный гель «Униагель» 1 кг',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/mitsubishi-k61.jpg',
+    image_url: '/media/mitsubishi-k61.jpg',
     is_featured: false,
   },
   // ── EKG ──────────────────────────────
@@ -651,7 +651,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электродный гель «Униагель» 250 гр',
     description_ru: '',
     category_slug: 'ekg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/uniagel-250.jpg',
+    image_url: '/media/uniagel-250.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -661,7 +661,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Клавиатура функциональная КФ-01 в комплекте с кабелем и адаптером',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Klaviatura-funkcionalnaya-KF-01-v-komplekte-s-kabelem-i-adapterom.jpg',
+    image_url: '/media/klaviatura-funkcionalnaya-kf-01-v-komplekte-s-kabelem-i-adapterom.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -671,7 +671,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Клавиатура функциональная КФ-02 в комплекте с кабелем и адаптером',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Klaviatura-funkcionalnaya-KF-02-v-komplekte-s-kabelem-i-adapterom.jpg',
+    image_url: '/media/klaviatura-funkcionalnaya-kf-02-v-komplekte-s-kabelem-i-adapterom.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -681,7 +681,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Молоток неврологический',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Molotok-nevrologicheskij.jpg',
+    image_url: '/media/molotok-nevrologicheskij.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -691,7 +691,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МВП-4',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MVP-4.png',
+    image_url: '/media/nejro-mvp-4.png',
     is_featured: true,
   },
   // ── EMG ──────────────────────────────
@@ -701,7 +701,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МВП-8',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MVP-8.png',
+    image_url: '/media/nejro-mvp-8.png',
     is_featured: true,
   },
   // ── EMG ──────────────────────────────
@@ -711,7 +711,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МВП-Микро',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MVP-mikro.jpg',
+    image_url: '/media/nejro-mvp-mikro.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -721,7 +721,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Паста электродная клеящая «Унипаста» 120 г.',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Pasta-elektrodnaya-kleyashhaya-Unipasta-120-g..jpg',
+    image_url: '/media/pasta-elektrodnaya-kleyashhaya-unipasta-120-g.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -731,7 +731,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод одноразовый концентрический игольчатый В50600',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-odnorazovyj-koncentricheskij-igolchatyj-V50600.jpg',
+    image_url: '/media/elektrod-odnorazovyj-koncentricheskij-igolchatyj-v50600.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -741,7 +741,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий отводящий на палец (кольцевой) широкий «ЭСО-2» без кабеля',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-otvodyashhij-na-palec-kolcevoj-shirokij-ESO-2-bez-kabelya.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-otvodyashhij-na-palec-kolcevoj-shirokij-eso-2-bez-kabelya.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -751,7 +751,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий отводящий на палец узкий «ЭСО-1» без кабеля; кольцевой',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/12/Elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-ESO-1-bez-kabelya-kolcevoj.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-bez-kabelya-kolcevoj.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -761,7 +761,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий отводящий на палец узкий «ЭСО-1» с кабелем отведения; кольцевой',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-ESO-1-s-kabelem-otvedeniya-kolcevoj.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-s-kabelem-otvedeniya-kolcevoj.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -771,7 +771,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий отводящий на палец широкий «ЭСО-2» с кабелем отведения; кольцевой',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-otvodyashhij-na-palec-shirokij-ESO-2-s-kabelem-otvedeniya-kolcevoj.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-otvodyashhij-na-palec-shirokij-eso-2-s-kabelem-otvedeniya-kolcevoj.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -781,7 +781,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий с постоянным межэлектродным расстоянием «ЭС-1» детский',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-ES-1-detskij.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-es-1-detskij.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -791,7 +791,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий с постоянным межэлектродным расстоянием «ЭС-2» взрослый',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-ES-2-vzroslyj-1.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-es-2-vzroslyj-1.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -801,7 +801,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий с постоянным межэлектродным расстоянием со съемными вкладышами «ЭС-2» взрослый',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-ES-2-vzroslyj.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-es-2-vzroslyj.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -811,7 +811,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод стимулирующий токовый вилочковый «ЭСТ-1» 2.5 м',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-stimulirujushhij-tokovyj-vilochkovyj-EST-1-2.5-m.jpg',
+    image_url: '/media/elektrod-stimulirujushhij-tokovyj-vilochkovyj-est-1-2-5-m.jpg',
     is_featured: false,
   },
   // ── EMG ──────────────────────────────
@@ -821,7 +821,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод токовый стимулирующий вилочковый «ЭСТ-2» 2.5 м',
     description_ru: '',
     category_slug: 'emg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-tokovyj-stimulirujushhij-vilochkovyj-EST-2-2.5-m.jpg',
+    image_url: '/media/elektrod-tokovyj-stimulirujushhij-vilochkovyj-est-2-2-5-m.jpg',
     is_featured: false,
   },
   // ── ERG ──────────────────────────────
@@ -831,7 +831,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр-ЭРГ',
     description_ru: '',
     category_slug: 'erg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-Spektr-ERG.png',
+    image_url: '/media/nejron-spektr-erg.png',
     is_featured: false,
   },
   // ── HIRURGIYA ──────────────────────────────
@@ -841,7 +841,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Оригинальный перфузор удлинитель B. Braun',
     description_ru: '',
     category_slug: 'hirurgiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/05/perfuzor-b-braun.jpeg',
+    image_url: '/media/perfuzor-b-braun.jpg',
     is_featured: false,
   },
   // ── IOM ──────────────────────────────
@@ -851,7 +851,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-ИОМ-16/С',
     description_ru: '',
     category_slug: 'iom',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-IOM-16S1.jpg',
+    image_url: '/media/nejro-iom-16s1.jpg',
     is_featured: false,
   },
   // ── IOM ──────────────────────────────
@@ -861,7 +861,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-ИОМ-32/Б',
     description_ru: '',
     category_slug: 'iom',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/IOM-X2-RUS1.png',
+    image_url: '/media/iom-x2-rus1.png',
     is_featured: false,
   },
   // ── IOM ──────────────────────────────
@@ -871,7 +871,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-ИОМ-32/С',
     description_ru: '',
     category_slug: 'iom',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-IOM-32S1.png',
+    image_url: '/media/nejro-iom-32s1.png',
     is_featured: true,
   },
   // ── IOM ──────────────────────────────
@@ -881,7 +881,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-ИОМ-64/Б',
     description_ru: '',
     category_slug: 'iom',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/neiro-iom-641.jpg',
+    image_url: '/media/neiro-iom-641.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -891,7 +891,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Автономная псг под контролем персонала (тип I)',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-sm-21.png',
+    image_url: '/media/nejron-spektr-sm-21.png',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -901,7 +901,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Амбулаторная псг с видеорегистрацией (тип II)',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/1Nejron-spektr-sm-21.png',
+    image_url: '/media/1nejron-spektr-sm-21.png',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -911,7 +911,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Блок пациента «Нейрон-Спектр-БП/ПСГ»',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Blok-pacienta-Nejron-Spektr-BPPSG1.jpg',
+    image_url: '/media/blok-pacienta-nejron-spektr-bppsg1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -921,7 +921,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик воздушного потока «ДДД-1»',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-vozdushnogo-potoka-DDD-1-1.jpg',
+    image_url: '/media/datchik-vozdushnogo-potoka-ddd-1-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -931,7 +931,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик воздушного потока ДДД-3-20',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-vozdushnogo-potoka-DDD-3-20-1.png',
+    image_url: '/media/datchik-vozdushnogo-potoka-ddd-3-20-1.png',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -941,7 +941,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик воздушного потока ДДД-4-20',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-vozdushnogo-potoka-DDD-4-20-scaled-1.jpg',
+    image_url: '/media/datchik-vozdushnogo-potoka-ddd-4-20-scaled-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -951,7 +951,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик дыхания ДДД-2; назальная канюля, разъем 3.5 стерео, 2 м',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-dyhaniya-DDD-2-nazalnaya-kanjulya-razem-3.5-stereo-2-m-1.jpg',
+    image_url: '/media/datchik-dyhaniya-ddd-2-nazalnaya-kanjulya-razem-3-5-stereo-2-m-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -961,7 +961,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик дыхания термисторный ДДТ-7-20',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-dyhaniya-termistornyj-DDT-7-20-1.jpg',
+    image_url: '/media/datchik-dyhaniya-termistornyj-ddt-7-20-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -971,7 +971,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик дыхания термисторный ДДТ-8-10',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-dyhaniya-termistornyj-DDT-8-10-1.jpg',
+    image_url: '/media/datchik-dyhaniya-termistornyj-ddt-8-10-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -981,7 +981,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик индукционный экскурсии грудной клетки и брюшной стенки «ДДИ-1-22»',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-indukcionnyj-ekskursii-grudnoj-kletki-i-brjushnoj-stenki-1.jpg',
+    image_url: '/media/datchik-indukcionnyj-ekskursii-grudnoj-kletki-i-brjushnoj-stenki-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -991,7 +991,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик положения тела «ДПТ-2-22»',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-polozheniya-tela-DPT-2-22-1.jpg',
+    image_url: '/media/datchik-polozheniya-tela-dpt-2-22-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1001,7 +1001,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик пульсоксиметрический SpO2; детский',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-pulsoksimetricheskij-SpO2-detskij-1.jpg',
+    image_url: '/media/datchik-pulsoksimetricheskij-spo2-detskij-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1011,7 +1011,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик храпа ДХ-1',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-hrapa-DH-1-1.jpg',
+    image_url: '/media/datchik-hrapa-dh-1-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1021,7 +1021,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель для подключения одноразового электрода с коннектором»кнопка», touch-proof',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-dlya-podkljucheniya-odnorazovogo-elektroda-s-konnektoromknopka-touch-proof-4-1.jpg',
+    image_url: '/media/kabel-dlya-podkljucheniya-odnorazovogo-elektroda-s-konnektoromknopka-touch-proof-4-1.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1031,7 +1031,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Канюля назальная, взрослая, 95 см',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kanjulya-nazalnaya-vzroslaya-95-sm.png',
+    image_url: '/media/kanjulya-nazalnaya-vzroslaya-95-sm.png',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1041,7 +1041,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кардиореспираторный мониторинг (тип III)',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejron-spektr-sm-2.png',
+    image_url: '/media/nejron-spektr-sm-2.png',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1051,7 +1051,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Переходник для назальной канюли MTLL230-9',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Perehodnik-dlya-nazalnoj-kanjuli-MTLL230-9.jpg',
+    image_url: '/media/perehodnik-dlya-nazalnoj-kanjuli-mtll230-9.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1061,7 +1061,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Стационарная псг под контролем персонала (тип I)',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Stacionarnaya-psg-pod-kontrolem-personala-tip-I.jpg',
+    image_url: '/media/stacionarnaya-psg-pod-kontrolem-personala-tip-i.jpg',
     is_featured: false,
   },
   // ── PSG ──────────────────────────────
@@ -1071,7 +1071,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ВП чашечковый с кабелем отведения для регистрации движения конечностей',
     description_ru: '',
     category_slug: 'psg',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-VP-chashechkovyj-s-kabelem-otvedeniya-dlya-registracii-dvizheniya-konechnostej-belyj-3-m.jpg',
+    image_url: '/media/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-dlya-registracii-dvizheniya-konechnostej-belyj-3-m.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1081,7 +1081,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Блок звукового стимулятора',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Blok-zvukovogo-stimulyatora.jpg',
+    image_url: '/media/blok-zvukovogo-stimulyatora.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1091,7 +1091,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Блок электронный «Полирегистратор»',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Blok-elektronnyj-Poliregistrator.png',
+    image_url: '/media/blok-elektronnyj-poliregistrator.png',
     is_featured: true,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1101,7 +1101,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик пульсоксиметрический SpO2; взрослый',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-pulsoksimetricheskij-SpO2-vzroslyj-1.jpg',
+    image_url: '/media/datchik-pulsoksimetricheskij-spo2-vzroslyj-1.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1111,7 +1111,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Датчик теппинг-теста',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Datchik-tepping-testa.png',
+    image_url: '/media/datchik-tepping-testa.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1121,7 +1121,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Динамометр кистевой',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Dinamometr-kistevoj.png',
+    image_url: '/media/dinamometr-kistevoj.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1131,7 +1131,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Зрительно-моторный анализатор',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Zritelno-motornyj-analizator.png',
+    image_url: '/media/zritelno-motornyj-analizator.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1141,7 +1141,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведений ЭКГ (для отведения от конечностей)',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedenij-EKG-dlya-otvedeniya-ot-konechnostej.jpg',
+    image_url: '/media/kabel-otvedenij-ekg-dlya-otvedeniya-ot-konechnostej.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1151,7 +1151,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Карточка Люшера',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kartochka-Ljushera.jpg',
+    image_url: '/media/kartochka-ljushera.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1161,7 +1161,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кнопка пациента для подключения к зрительно моторному анализатору; разъем micro Jack',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Knopka-pacienta-dlya-podkljucheniya-k-zritelno-motornomu-analizatoru-razem-micro-Jack.png',
+    image_url: '/media/knopka-pacienta-dlya-podkljucheniya-k-zritelno-motornomu-analizatoru-razem-micro-jack.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1171,7 +1171,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Комплект красно-черных таблиц Шульте-Платонова',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Komplekt-krasno-chernyh-tablic-Shulte-Platonova.jpg',
+    image_url: '/media/komplekt-krasno-chernyh-tablic-shulte-platonova.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1181,7 +1181,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Комплект черно-белых таблиц Шульте-Платонова',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Komplekt-cherno-belyh-tablic-Shulte-Platonova.jpg',
+    image_url: '/media/komplekt-cherno-belyh-tablic-shulte-platonova.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1191,7 +1191,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Координациометр',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Koordinaciometr.jpg',
+    image_url: '/media/koordinaciometr.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1201,7 +1201,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Детство',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Detstvo.png',
+    image_url: '/media/ns-psihotest-detstvo.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1211,7 +1211,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Кандидат',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Kandidat.png',
+    image_url: '/media/ns-psihotest-kandidat.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1221,7 +1221,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Профэкстрим',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Profekstrim.png',
+    image_url: '/media/ns-psihotest-profekstrim.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1231,7 +1231,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Спорт',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Sport.png',
+    image_url: '/media/ns-psihotest-sport.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1241,7 +1241,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Старт',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Start.png',
+    image_url: '/media/ns-psihotest-start.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1251,7 +1251,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Транспорт',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Transport.png',
+    image_url: '/media/ns-psihotest-transport.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1261,7 +1261,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Светостимулятор выносной',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Svetostimulyator-vynosnoj.jpg',
+    image_url: '/media/svetostimulyator-vynosnoj.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1271,7 +1271,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Тестовая клавиатура',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Testovaya-klaviatura.png',
+    image_url: '/media/testovaya-klaviatura.png',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1281,7 +1281,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Труба зрительно-моторная; тубус',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Truba-zritelno-motornaya-tubus.jpg',
+    image_url: '/media/truba-zritelno-motornaya-tubus.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1291,7 +1291,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Штатив настольный в сборе «ШН-1H»; большой',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Shtativ-nastolnyj-v-sbore-ShN-1H-bolshoj.jpg',
+    image_url: '/media/shtativ-nastolnyj-v-sbore-shn-1h-bolshoj.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1301,7 +1301,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Штатив настольный в сборе «ШНМ-1Н»;малый',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Shtativ-nastolnyj-v-sbore-ShNM-1Nmalyj.jpg',
+    image_url: '/media/shtativ-nastolnyj-v-sbore-shnm-1nmalyj.jpg',
     is_featured: false,
   },
   // ── PSIHOFIZIOLOGIYA ──────────────────────────────
@@ -1311,7 +1311,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭЭГ ушной',
     description_ru: '',
     category_slug: 'psihofiziologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EEG-ushnoj.jpg',
+    image_url: '/media/elektrod-eeg-ushnoj.jpg',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1321,7 +1321,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Велоэргометр для проведения нагрузочных тестов e-Bike',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Ergometr-Corival.png',
+    image_url: '/media/ergometr-corival.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1331,7 +1331,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Жилет крепления электродов двух каналов ЭКГ',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Zhilet-krepleniya-elektrodov-dvuh-kanalov-EKG.png',
+    image_url: '/media/zhilet-krepleniya-elektrodov-dvuh-kanalov-ekg.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1341,7 +1341,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'НС-Психотест Эксперт',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/NS-Psihotest-Ekspert.png',
+    image_url: '/media/ns-psihotest-ekspert.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1351,7 +1351,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Система для кардиореабилитации с БОС',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Sistema-dlya-kardioreabilitacii-s-BOS.png',
+    image_url: '/media/sistema-dlya-kardioreabilitacii-s-bos.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1361,7 +1361,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Средство перевязочное и фиксирующее Transpore',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Sredstvo-perevyazochnoe-i-fiksirujushhee-Transpore.jpg',
+    image_url: '/media/sredstvo-perevyazochnoe-i-fiksirujushhee-transpore.jpg',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1371,7 +1371,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Стойка для монитора RackStone PMW49-M; черная',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Zhilet-krepleniya-elektrodov-dvuh-kanalov-EKG.png',
+    image_url: '/media/zhilet-krepleniya-elektrodov-dvuh-kanalov-ekg.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1381,7 +1381,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ЭКГ одноразовый PG10S; Fiab, Италия',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-EKG-odnorazovyj-PG10S-Fiab-Italiya.jpg',
+    image_url: '/media/elektrod-ekg-odnorazovyj-pg10s-fiab-italiya.jpg',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1391,7 +1391,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Эргометр Corival',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Ergometr-Corival.png',
+    image_url: '/media/ergometr-corival.png',
     is_featured: false,
   },
   // ── REABILITACIYA ──────────────────────────────
@@ -1401,7 +1401,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Эргометр, модель Valiant',
     description_ru: '',
     category_slug: 'reabilitaciya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Ergometr-model-Valiant1.png',
+    image_url: '/media/ergometr-model-valiant1.png',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1411,7 +1411,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Заглушка калибровочная',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Zaglushka-kalibrovochnaya.jpg',
+    image_url: '/media/zaglushka-kalibrovochnaya.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1421,7 +1421,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведения РВГ',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedeniya-RVG.jpg',
+    image_url: '/media/kabel-otvedeniya-rvg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1431,7 +1431,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведения РЭГ и РВГ',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedeniya-REG-i-RVG.jpg',
+    image_url: '/media/kabel-otvedeniya-reg-i-rvg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1441,7 +1441,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведения для биполярного режима',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedeniya-dlya-bipolyarnogo-rezhima.jpg',
+    image_url: '/media/kabel-otvedeniya-dlya-bipolyarnogo-rezhima.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1451,7 +1451,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель отведения для тетраполярного режима',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-otvedeniya-dlya-tetrapolyarnogo-rezhima.jpg',
+    image_url: '/media/kabel-otvedeniya-dlya-tetrapolyarnogo-rezhima.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1461,7 +1461,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Рео-Спектр-2',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Reo-Spektr-2V.png',
+    image_url: '/media/reo-spektr-2v.png',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1471,7 +1471,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Рео-Спектр-2/В',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Reo-Spektr-2V.png',
+    image_url: '/media/reo-spektr-2v.png',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1481,7 +1481,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Рео-Спектр-2/Р',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Reo-Spektr-2V.png',
+    image_url: '/media/reo-spektr-2v.png',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1491,7 +1491,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Рео-Спектр-3',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Reo-Spektr-3R.png',
+    image_url: '/media/reo-spektr-3r.png',
     is_featured: true,
   },
   // ── REO ──────────────────────────────
@@ -1501,7 +1501,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Рео-Спектр-3/Р',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Reo-Spektr-3R.png',
+    image_url: '/media/reo-spektr-3r.png',
     is_featured: true,
   },
   // ── REO ──────────────────────────────
@@ -1511,7 +1511,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для биполярной РЭГ',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-bipolyarnoj-REG.jpg',
+    image_url: '/media/elektrod-dlya-bipolyarnoj-reg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1521,7 +1521,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации ПРКГ/Полиреокардиографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-PRKG.jpg',
+    image_url: '/media/elektrod-prkg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1531,7 +1531,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации РВГ/Реовазографии из электропроводящей ткани',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-RVG-iz-elektroprovodyashhej-tkani.jpg',
+    image_url: '/media/elektrod-rvg-iz-elektroprovodyashhej-tkani.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1541,7 +1541,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации РГГ/Реогепатографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-RGG.jpg',
+    image_url: '/media/elektrod-dlya-registracii-rgg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1551,7 +1551,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации РПГ/Реопульмонографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-reopulmonografii-46-h-28-mm.jpg',
+    image_url: '/media/elektrod-dlya-registracii-reopulmonografii-46-h-28-mm.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1561,7 +1561,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации РРГ/Реоренографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-RRG.jpg',
+    image_url: '/media/elektrod-dlya-registracii-rrg.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1571,7 +1571,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации РУГ/Реоутерографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-RUG.jpg',
+    image_url: '/media/elektrod-dlya-registracii-rug.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1581,7 +1581,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации интегральной реокардиографии по Тищенко',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-integralnoj-reokardiografii-po-Tishhenko.jpg',
+    image_url: '/media/elektrod-dlya-registracii-integralnoj-reokardiografii-po-tishhenko.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1591,7 +1591,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации реокардиографии по Кубичеку; рулетка «грудная»',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-reokardiografii-po-Kubicheku-ruletka-grudnaya.jpg',
+    image_url: '/media/elektrod-dlya-registracii-reokardiografii-po-kubicheku-ruletka-grudnaya.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1601,7 +1601,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации реокардиографии по Кубичеку; рулетка «шейная»',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-reokardiografii-po-Kubichekumdash-ruletka-shejnaya.jpg',
+    image_url: '/media/elektrod-dlya-registracii-reokardiografii-po-kubichekumdash-ruletka-shejnaya.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1611,7 +1611,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод для регистрации тетраполярной реоэнцефалографии',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-dlya-registracii-tetrapolyarnoj-reoencefalografii.jpg',
+    image_url: '/media/elektrod-dlya-registracii-tetrapolyarnoj-reoencefalografii.jpg',
     is_featured: false,
   },
   // ── REO ──────────────────────────────
@@ -1621,7 +1621,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ректальный для регистрации РПрГ/реопростатографии с кабелем отведения',
     description_ru: '',
     category_slug: 'reo',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-rektalnyj-dlya-registracii-reoprostatografii-s-kabelem-otvedeniya.jpg',
+    image_url: '/media/elektrod-rektalnyj-dlya-registracii-reoprostatografii-s-kabelem-otvedeniya.jpg',
     is_featured: false,
   },
   // ── SFIGMOGRAFIYA ──────────────────────────────
@@ -1631,7 +1631,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Система для объемной сфигмографии BPlab Angio',
     description_ru: '',
     category_slug: 'sfigmografiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2024/10/Angio_knew.jpg',
+    image_url: '/media/angio-knew.jpg',
     is_featured: true,
   },
   // ── SPIRO ──────────────────────────────
@@ -1641,7 +1641,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Спиро-Спектр',
     description_ru: '',
     category_slug: 'spiro',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Spiro-Spektr.png',
+    image_url: '/media/spiro-spektr.png',
     is_featured: true,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1651,7 +1651,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Аудио-СМАРТ',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Audio-SMART.png',
+    image_url: '/media/audio-smart.png',
     is_featured: false,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1661,7 +1661,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кабель для подключения одноразовых электродов с коннектором «аллигатор», touch-proof',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof-1.jpg',
+    image_url: '/media/kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof-1.jpg',
     is_featured: false,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1671,7 +1671,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-Аудио',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-AudioSVP-1.png',
+    image_url: '/media/nejro-audiosvp-1.png',
     is_featured: true,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1681,7 +1681,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-Аудио/СВП',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-AudioSVP.png',
+    image_url: '/media/nejro-audiosvp.png',
     is_featured: true,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1691,7 +1691,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-Аудио/ТА',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-AudioTA-4.jpg',
+    image_url: '/media/nejro-audiota-4.jpg',
     is_featured: true,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1701,7 +1701,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейрон-Спектр 61',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/12/Nejron-Spektr-61.png',
+    image_url: '/media/nejron-spektr-61.png',
     is_featured: false,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1711,7 +1711,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Подставка для Аудио-СМАРТ',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Podstavka-dlya-Audio-SMART.jpg',
+    image_url: '/media/podstavka-dlya-audio-smart.jpg',
     is_featured: false,
   },
   // ── SURDOLOGIYA ──────────────────────────────
@@ -1721,7 +1721,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Электрод ВП чашечковый с кабелем отведения «ЭВП»',
     description_ru: '',
     category_slug: 'surdologiya',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Elektrod-VP-chashechkovyj-s-kabelem-otvedeniya-EVP-5-sht.jpg',
+    image_url: '/media/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-evp-5-sht.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1731,7 +1731,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» ИД-02-100, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-02-100-P-100-mm-placebo.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-placebo.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1741,7 +1741,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» ИД-02-100-П, 100 мм ; placebo',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-02-100-P-100-mm-placebo.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-placebo.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1751,7 +1751,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» ИД-02-50, 50 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-02-50-50-mm.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-02-50-50-mm.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1761,7 +1761,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» ИД-03-100, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-03-100-100-mm.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-03-100-100-mm.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1771,7 +1771,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» охлаждаемый ИД-02-100-О, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ohlazhdaemyj-ID-02-100-O-100-mm-dlina-kabelya-15-m.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-ohlazhdaemyj-id-02-100-o-100-mm-dlina-kabelya-15-m.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1781,7 +1781,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» угловой ИДУ-02-100, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-02-100-P-100-mm-placebo.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-placebo.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1791,7 +1791,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» угловой ИДУ-02-100-П, 100 мм; placebo',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ID-02-100-P-100-mm-placebo.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-placebo.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1801,7 +1801,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» угловой ИДУ-03-100, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-uglovoj-IDU-03-100-100-mm.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-uglovoj-idu-03-100-100-mm.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1811,7 +1811,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» угловой охлаждаемый ИДУ-02-100-О, 100 мм',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ohlazhdaemyj-ID-02-100-O-100-mm-dlina-kabelya-15-m.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-ohlazhdaemyj-id-02-100-o-100-mm-dlina-kabelya-15-m.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1821,7 +1821,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Индуктор двойной «восьмерка» угловой охлаждаемый ИДУ-02-100-О-П, 100 мм; placebo',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Induktor-dvojnoj-vosmerka-ohlazhdaemyj-ID-02-100-O-100-mm-dlina-kabelya-15-m.jpg',
+    image_url: '/media/induktor-dvojnoj-vosmerka-ohlazhdaemyj-id-02-100-o-100-mm-dlina-kabelya-15-m.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1831,7 +1831,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кресло «Комфорт» с кронштейном «К-9»',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kreslo-Komfort-s-kronshtejnom-K-9.jpg',
+    image_url: '/media/kreslo-komfort-s-kronshtejnom-k-9.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1841,7 +1841,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Кронштейн для размещения индуктора магнитного стимулятора в нерабочем состоянии К-8',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Kronshtejn-dlya-razmeshheniya-induktora-magnitnogo-stimulyatora-v-nerabochem-sostoyanii-K-8.jpg',
+    image_url: '/media/kronshtejn-dlya-razmeshheniya-induktora-magnitnogo-stimulyatora-v-nerabochem-sostoyanii-k-8.jpg',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1851,7 +1851,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Лицензия на использование программы для ЭВМ «Нейро-МС.NET»',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Licenziya-na-ispolzovanie-programmy-dlya-EVM-Nejro-MS.NET_.png',
+    image_url: '/media/licenziya-na-ispolzovanie-programmy-dlya-evm-nejro-ms-net.png',
     is_featured: false,
   },
   // ── TMS ──────────────────────────────
@@ -1861,7 +1861,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МС/Д диагностический',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MSD-diagnosticheskij.png',
+    image_url: '/media/nejro-msd-diagnosticheskij.png',
     is_featured: true,
   },
   // ── TMS ──────────────────────────────
@@ -1871,7 +1871,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МС/Д терапевтический',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MSD-terapevticheskij-1.png',
+    image_url: '/media/nejro-msd-terapevticheskij-1.png',
     is_featured: true,
   },
   // ── TMS ──────────────────────────────
@@ -1881,7 +1881,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Нейро-МС/Д терапевтический расширенный',
     description_ru: '',
     category_slug: 'tms',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2021/10/Nejro-MSD-terapevticheskij-rasshirennyj.png',
+    image_url: '/media/nejro-msd-terapevticheskij-rasshirennyj.png',
     is_featured: true,
   },
   // ── ULTRAZVUKOVAYA-DIAGNOSTIKA ──────────────────────────────
@@ -1891,7 +1891,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Бумага для УЗИ «Mitsubishi k61b-ce» матовая',
     description_ru: '',
     category_slug: 'uzi',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/mitsubishi-k61.jpg',
+    image_url: '/media/mitsubishi-k61.jpg',
     is_featured: false,
   },
   // ── ULTRAZVUKOVAYA-DIAGNOSTIKA ──────────────────────────────
@@ -1901,7 +1901,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Бумага для УЗИ «Opstar S-6100» матовая',
     description_ru: '',
     category_slug: 'uzi',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/opstar_6100.jpg',
+    image_url: '/media/opstar-6100.jpg',
     is_featured: false,
   },
   // ── ULTRAZVUKOVAYA-DIAGNOSTIKA ──────────────────────────────
@@ -1911,7 +1911,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Гель для УЗИ «Акугель» средней/высокой вязкости 5 кг',
     description_ru: '',
     category_slug: 'uzi',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/akugel.jpg',
+    image_url: '/media/akugel.jpg',
     is_featured: false,
   },
   // ── ULTRAZVUKOVAYA-DIAGNOSTIKA ──────────────────────────────
@@ -1921,7 +1921,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Гель для УЗИ «Медиагель» средней/высокой вязкости 1 кг',
     description_ru: '',
     category_slug: 'uzi',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/mediagel-1000-2.jpg',
+    image_url: '/media/mediagel-1000-2.jpg',
     is_featured: false,
   },
   // ── ULTRAZVUKOVAYA-DIAGNOSTIKA ──────────────────────────────
@@ -1931,7 +1931,7 @@ export const SEED_PRODUCTS = [
     name_ru: 'Гель для УЗИ «Медиагель» средней/высокой вязкости 250 гр',
     description_ru: '',
     category_slug: 'uzi',
-    image_url: 'https://suncarhealthcare.kz/wp-content/uploads/2022/01/mediagel-250.jpg',
+    image_url: '/media/mediagel-250.jpg',
     is_featured: false,
   },
 ];
