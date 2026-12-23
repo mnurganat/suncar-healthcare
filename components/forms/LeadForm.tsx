@@ -1,40 +1,32 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { z } from "zod";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { CheckCircle } from "lucide-react";
-
-const schema = z.object({
-  name: z.string().min(2),
-  phone: z.string().min(10),
-  email: z.string().email().optional().or(z.literal("")),
-  message: z.string().optional(),
-});
-
-type FormData = z.infer<typeof schema>;
+import { leadSchema, type LeadData } from "@/lib/leadSchema";
 
 interface LeadFormProps {
   productId?: string;
   productName?: string;
-  onSuccess?: () => void;
+  /** Короткая форма «Заказать звонок»: имя, телефон, согласие. */
+  short?: boolean;
 }
 
-export default function LeadForm({ productId, productName, onSuccess }: LeadFormProps) {
-  const t = useTranslations("lead_form");
+export default function LeadForm({ productId, productName, short }: LeadFormProps) {
+  const t = useTranslations(short ? "callback_form" : "lead_form");
+  const tf = useTranslations("lead_form");
+  const locale = useLocale();
   const [success, setSuccess] = useState(false);
-  const [serverError, setServerError] = useState("");
+  const [failed, setFailed] = useState(false);
+  const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm<LeadData>({
+    resolver: zodResolver(leadSchema),
+  });
 
-  const {
-    register,
-    handleSubmit,
-    formState: { errors, isSubmitting },
-  } = useForm<FormData>({ resolver: zodResolver(schema) });
-
-  async function onSubmit(data: FormData) {
-    setServerError("");
+  async function onSubmit(data: LeadData) {
+    setFailed(false);
     try {
       const res = await fetch("/api/leads", {
         method: "POST",
@@ -43,88 +35,62 @@ export default function LeadForm({ productId, productName, onSuccess }: LeadForm
       });
       if (!res.ok) throw new Error();
       setSuccess(true);
-      onSuccess?.();
     } catch {
-      setServerError(t("error"));
+      setFailed(true);
     }
   }
 
   if (success) {
     return (
-      <div style={{ textAlign: "center", padding: "32px 0" }}>
-        <CheckCircle size={48} style={{ color: "var(--blue)", margin: "0 auto 16px" }} />
-        <h3 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: 22, fontWeight: 700, color: "var(--ink)", marginBottom: 8 }}>
-          {t("success_title")}
-        </h3>
-        <p style={{ fontSize: 14, color: "var(--gray)", lineHeight: 1.7 }}>{t("success_text")}</p>
+      <div className="form-done" role="status">
+        <CheckCircle size={40} aria-hidden="true" />
+        <p>{short ? t("success") : `${tf("success_title")}. ${tf("success_text")}`}</p>
       </div>
     );
   }
 
-  const inputStyle = {
-    width: "100%",
-    border: "1.5px solid var(--border)",
-    padding: "11px 14px",
-    fontSize: 14,
-    outline: "none",
-    fontFamily: "inherit",
-    transition: "border-color 0.2s",
-  };
-
-  const labelStyle = {
-    display: "block",
-    fontSize: 12,
-    fontWeight: 700,
-    color: "var(--ink)",
-    marginBottom: 6,
-    textTransform: "uppercase" as const,
-    letterSpacing: "0.05em",
-  };
-
-  const errorStyle = { fontSize: 11, color: "#dc2626", marginTop: 4 };
+  const field = (
+    name: "name" | "phone" | "email" | "company" | "end_user",
+    label: string,
+    type = "text",
+    error?: string
+  ) => (
+    <label className="field">
+      <span>{t(`${label}_label`)}</span>
+      <input {...register(name)} type={type} placeholder={t(`${label}_placeholder`)} aria-invalid={!!errors[name]} />
+      {errors[name] && <em>{error}</em>}
+    </label>
+  );
 
   return (
-    <div>
-      <p style={{ fontSize: 13, color: "var(--gray)", marginBottom: 24, lineHeight: 1.6 }}>{t("subtitle")}</p>
-      {productName && (
-        <div style={{ background: "var(--blue-lt)", borderLeft: "3px solid var(--blue)", padding: "12px 16px", marginBottom: 24, fontSize: 13, color: "var(--ink)" }}>
-          <strong>Товар:</strong> {productName}
-        </div>
+    <form className="lead-form" onSubmit={handleSubmit(onSubmit)} noValidate>
+      <p>{t("subtitle")}</p>
+      {productName && <p className="form-product"><strong>{tf("product")}:</strong> {productName}</p>}
+      {field("name", "name", "text", tf("required"))}
+      {field("phone", "phone", "tel", tf("phone_invalid"))}
+      {!short && (
+        <>
+          {field("email", "email", "email", tf("email_invalid"))}
+          {field("company", "company")}
+          {field("end_user", "end_user")}
+          <label className="field">
+            <span>{tf("message_label")}</span>
+            <textarea {...register("message")} rows={3} placeholder={tf("message_placeholder")} />
+          </label>
+        </>
       )}
-      <form onSubmit={handleSubmit(onSubmit)} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-        <div>
-          <label style={labelStyle}>{t("name_label")} *</label>
-          <input {...register("name")} placeholder={t("name_placeholder")} style={inputStyle} />
-          {errors.name && <p style={errorStyle}>{t("required")}</p>}
-        </div>
-        <div>
-          <label style={labelStyle}>{t("phone_label")} *</label>
-          <input {...register("phone")} placeholder={t("phone_placeholder")} type="tel" style={inputStyle} />
-          {errors.phone && <p style={errorStyle}>{t("phone_invalid")}</p>}
-        </div>
-        <div>
-          <label style={labelStyle}>{t("email_label")}</label>
-          <input {...register("email")} placeholder={t("email_placeholder")} type="email" style={inputStyle} />
-        </div>
-        <div>
-          <label style={labelStyle}>{t("message_label")}</label>
-          <textarea
-            {...register("message")}
-            placeholder={t("message_placeholder")}
-            rows={3}
-            style={{ ...inputStyle, resize: "vertical" }}
-          />
-        </div>
-        {serverError && <p style={{ ...errorStyle, fontSize: 13 }}>{serverError}</p>}
-        <button
-          type="submit"
-          disabled={isSubmitting}
-          className="btn-primary"
-          style={{ width: "100%", justifyContent: "center", opacity: isSubmitting ? 0.7 : 1 }}
-        >
-          {isSubmitting ? t("submitting") : t("submit")}
-        </button>
-      </form>
-    </div>
+      <input {...register("website")} className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <label className="consent">
+        <input type="checkbox" {...register("consent")} />
+        <span>
+          {tf("consent")}. <Link href={`/${locale}/privacy`} target="_blank">{tf("consent_link")}</Link>
+        </span>
+      </label>
+      {errors.consent && <em className="form-error">{tf("consent_required")}</em>}
+      {failed && <em className="form-error" role="alert">{tf("error")}</em>}
+      <button type="submit" className="btn-primary" disabled={isSubmitting}>
+        {isSubmitting ? t("submitting") : t("submit")}
+      </button>
+    </form>
   );
 }

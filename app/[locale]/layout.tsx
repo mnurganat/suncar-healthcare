@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
-import localFont from "next/font/local";
+import { Onest, Roboto } from "next/font/google";
+import { notFound } from "next/navigation";
+import { alternates } from "@/lib/seo";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import FloatingContact from "@/components/layout/FloatingContact";
+import ScrollToTop from "@/components/layout/ScrollToTop";
 import "../globals.css";
 
 // Body: Roboto (Cyrillic + Latin)
 const roboto = Roboto({
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
   weight: ["300", "400", "500", "700", "900"],
   variable: "--font-roboto",
   display: "swap",
 });
 
-// Headings: Cactus Classical Serif
-const cactus = localFont({
-  src: "../../public/fonts/CactusClassicalSerif-Regular.woff2",
-  variable: "--font-cactus",
+// Headings: Onest (кириллица с казахскими буквами)
+const onest = Onest({
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
+  variable: "--font-head",
   display: "swap",
-  weight: "400",
 });
 
 export function generateStaticParams() {
@@ -35,56 +36,18 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "meta" });
-
-  const localeMap: Record<string, string> = { ru: "ru_KZ", kz: "kk_KZ", en: "en_KZ" };
+  const ogLocale = locale === "kz" ? "kk_KZ" : locale === "en" ? "en_KZ" : "ru_KZ";
+  // Индексация закрыта, пока на боевом домене не задано ALLOW_INDEXING=true.
+  const index = process.env.ALLOW_INDEXING === "true";
 
   return {
-    title: {
-      default: "Suncar Healthcare — медицинское оборудование в Казахстане",
-      template: "%s | Suncar Healthcare",
-    },
+    title: { default: t("title"), template: "%s | Suncar Healthcare" },
     description: t("description"),
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://suncarhealthcare.kz"),
-    keywords: [
-      "медицинское оборудование Казахстан",
-      "медоборудование Алматы",
-      "оснащение клиник",
-      "медицинская техника",
-      "Suncar Healthcare Казахстан",
-      "suncarhealthcare.kz",
-    ],
-    authors: [{ name: "Suncar Healthcare", url: "https://suncarhealthcare.kz" }],
-    creator: "Suncar Healthcare",
-    publisher: "Suncar Healthcare",
-    category: "Medical Equipment",
-    icons: { icon: "/favicon.ico" },
-    openGraph: {
-      type: "website",
-      locale: localeMap[locale] ?? "ru_KZ",
-      alternateLocale: ["ru_KZ", "kk_KZ", "en_KZ"].filter(
-        (l) => l !== (localeMap[locale] ?? "ru_KZ")
-      ),
-      siteName: "Suncar Healthcare",
-      title: "Suncar Healthcare — медицинское оборудование",
-      description: t("description"),
-      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://suncarhealthcare.kz"}/${locale}`,
-    },
-    alternates: {
-      canonical: `https://suncarhealthcare.kz/${locale}`,
-      languages: {
-        "ru-KZ": "https://suncarhealthcare.kz/ru",
-        "kk-KZ": "https://suncarhealthcare.kz/kz",
-        "en-KZ": "https://suncarhealthcare.kz/en",
-        "x-default": "https://suncarhealthcare.kz/ru",
-      },
-    },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-    },
+    openGraph: { type: "website", locale: ogLocale, siteName: "Suncar Healthcare", title: t("title"), description: t("description") },
+    alternates: alternates(locale),
+    robots: { index, follow: index },
   };
 }
 
@@ -96,17 +59,19 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!(routing.locales as readonly string[]).includes(locale)) notFound();
   setRequestLocale(locale);
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${roboto.variable} ${cactus.variable}`}>
-      <body className="min-h-screen flex flex-col antialiased" style={{ fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', var(--font-roboto), Roboto, sans-serif" }}>
+    <html lang={locale === "kz" ? "kk" : locale} className={`${roboto.variable} ${onest.variable}`}>
+      <body className="min-h-screen flex flex-col antialiased">
         <NextIntlClientProvider messages={messages}>
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
           <FloatingContact />
+          <ScrollToTop />
         </NextIntlClientProvider>
       </body>
     </html>

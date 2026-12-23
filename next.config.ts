@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import oldSiteRedirects from "./data/redirects.json";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -14,6 +15,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/", destination: "/ru", permanent: false },
+      ...oldSiteRedirects.map((r) => ({ ...r, permanent: true })),
     ];
   },
 };

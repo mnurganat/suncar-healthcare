@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Plus, Minus } from "lucide-react";
 import type { Category } from "@/types";
 
@@ -35,6 +35,7 @@ function TreeNode({
   depth?: number;
 }) {
   const locale = useLocale();
+  const t = useTranslations("catalog");
   const hasChildren = node.children && node.children.length > 0;
   const isActive = node.slug === activeSlug;
   const [open, setOpen] = useState(
@@ -64,7 +65,7 @@ function TreeNode({
         {hasChildren && (
           <button
             onClick={() => setOpen(!open)}
-            aria-label={open ? "Свернуть" : "Развернуть"}
+            aria-label={open ? t("collapse") : t("expand")}
             style={{
               background: "none",
               border: "none",

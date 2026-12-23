@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { getCategories } from "@/lib/supabase/queries";
+import { getCategories, getProducts } from "@/lib/supabase/queries";
+import { alternates } from "@/lib/seo";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import CategoryCard from "@/components/catalog/CategoryCard";
 import CategoryTree from "@/components/catalog/CategoryTree";
-import CATEGORIES from "@/data/categoryTree";
-
-// Top-level categories only — for the cards grid
-const TOP_LEVEL = CATEGORIES.filter((c) => c.parent_id === null);
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -24,11 +21,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "catalog" });
   return {
     title: t("title"),
-    description: "Полный каталог лабораторного и медицинского оборудования — Suncar Healthcare Казахстан",
-    alternates: {
-      canonical: `https://suncarhealthcare.kz/${locale}/catalog`,
-      languages: { ru: "/ru/catalog", kk: "/kz/catalog", en: "/en/catalog" },
-    },
+    description: t("meta_description"),
+    alternates: alternates(locale, "/catalog"),
   };
 }
 
@@ -41,36 +35,34 @@ export default async function CatalogPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale });
 
-  // Try Supabase first; fall back to hardcoded tree for the cards grid
-  let gridCategories: any[] = TOP_LEVEL;
-  try {
-    const fetched = await getCategories(locale);
-    if (fetched.length > 0) gridCategories = fetched.filter((c: any) => !c.parent_id);
-  } catch {}
+  const categories = await getCategories(locale);
 
   return (
     <>
       <Breadcrumb items={[{ label: t("breadcrumb.catalog") }]} />
       <div style={{ maxWidth: 1400, margin: "0 auto", paddingTop: "60px", paddingBottom: "60px" }} className="px-5 md:px-14">
-        <h1 style={{ fontFamily: "var(--font-cactus), 'Cactus Classical Serif', serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "var(--ink)", marginBottom: 12 }}>
+        <h1 style={{ fontFamily: "var(--font-head), sans-serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "var(--ink)", marginBottom: 12 }}>
           {t("catalog.title")}
         </h1>
         <p style={{ fontSize: 15, color: "var(--gray)", marginBottom: 48 }}>
-          {t("categories.subtitle")}
+          {t("home.directions_sub", { categories: categories.length, products: (await getProducts()).length })}
         </p>
 
-        <div style={{ display: "grid", gridTemplateColumns: "280px 1fr", gap: 40 }} className="catalog-layout">
-          {/* Sidebar — always uses full hardcoded tree */}
+        <details className="catalog-mobile">
+          <summary>{t("catalog.all_categories")}</summary>
+          <CategoryTree categories={categories} />
+        </details>
+        <div className="catalog-layout">
           <aside>
             <div style={{ fontSize: 11, fontWeight: 700, color: "var(--gray)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 12 }}>
               {t("catalog.all_categories")}
             </div>
-            <CategoryTree categories={CATEGORIES as any} />
+            <CategoryTree categories={categories} />
           </aside>
 
           {/* Cards grid */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: 2 }}>
-            {gridCategories.map((cat: any) => (
+            {categories.filter((c) => !c.parent_id).map((cat) => (
               <CategoryCard key={cat.id} category={cat} />
             ))}
           </div>

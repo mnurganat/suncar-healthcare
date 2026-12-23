@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getAllCategorySlugs, getAllProductSlugs } from "@/lib/supabase/queries";
+import { getAllCategorySlugs, getProducts } from "@/lib/supabase/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -20,15 +20,8 @@ function urls(
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  let categorySlugs: string[] = [];
-  let productSlugs: string[] = [];
-
-  try {
-    [categorySlugs, productSlugs] = await Promise.all([
-      getAllCategorySlugs(),
-      getAllProductSlugs(),
-    ]);
-  } catch {}
+  const categorySlugs = await getAllCategorySlugs();
+  const products = await getProducts();
 
   return [
     ...urls("", 1.0, "weekly"),
@@ -36,10 +29,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...urls("/about", 0.7, "monthly"),
     ...urls("/services", 0.7, "monthly"),
     ...urls("/news", 0.8, "weekly"),
+    ...urls("/privacy", 0.2, "yearly"),
     ...urls("/contacts", 0.6, "monthly"),
-    ...urls("/osnashchenie-kdl", 0.8, "monthly"),
     ...urls("/partners", 0.7, "monthly"),
     ...categorySlugs.flatMap((slug) => urls(`/catalog/${slug}`, 0.8, "weekly")),
-    ...productSlugs.flatMap((slug) => urls(`/catalog/all/${slug}`, 0.75, "monthly")),
+    ...products.flatMap((p) => urls(`/catalog/${p.category?.slug}/${p.slug}`, 0.75, "monthly")),
   ];
 }

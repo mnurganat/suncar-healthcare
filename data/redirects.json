@@ -1,0 +1,842 @@
+[
+ {
+  "source": "/product/analiz-hodby",
+  "destination": "/ru/catalog/biomehanika/analiz-hodby"
+ },
+ {
+  "source": "/product/begovaya-dorozhka-serii-reaterra",
+  "destination": "/ru/catalog/biomehanika/begovaya-dorozhka-serii-reaterra"
+ },
+ {
+  "source": "/product/licenziya-na-ispolzovanie-programmy-dlya-evm-stedis-s-dopolnitelnym-modulem-reabilitaciya",
+  "destination": "/ru/catalog/biomehanika/licenziya-na-ispolzovanie-programmy-dlya-evm-stedis-s-dopolnitelnym-modulem-reabilitaciya"
+ },
+ {
+  "source": "/product/sistema-razgruzki-reaterra",
+  "destination": "/ru/catalog/biomehanika/sistema-razgruzki-reaterra"
+ },
+ {
+  "source": "/product/brainloc-6-0",
+  "destination": "/ru/catalog/eeg/brainloc-6-0"
+ },
+ {
+  "source": "/product/kabel-dlya-podkljucheniya-mostikovogo-ili-ushnogo-elektroda-eeg",
+  "destination": "/ru/catalog/eeg/kabel-dlya-podkljucheniya-mostikovogo-ili-ushnogo-elektroda-eeg"
+ },
+ {
+  "source": "/product/nejron-spektr-1",
+  "destination": "/ru/catalog/eeg/nejron-spektr-1"
+ },
+ {
+  "source": "/product/nejron-spektr-1-bos",
+  "destination": "/ru/catalog/eeg/nejron-spektr-1-bos"
+ },
+ {
+  "source": "/product/nejron-spektr-2",
+  "destination": "/ru/catalog/eeg/nejron-spektr-2"
+ },
+ {
+  "source": "/product/nejron-spektr-3",
+  "destination": "/ru/catalog/eeg/nejron-spektr-3"
+ },
+ {
+  "source": "/product/nejron-spektr-4",
+  "destination": "/ru/catalog/eeg/nejron-spektr-4"
+ },
+ {
+  "source": "/product/nejron-spektr-4-p",
+  "destination": "/ru/catalog/eeg/nejron-spektr-4-p"
+ },
+ {
+  "source": "/product/nejron-spektr-5",
+  "destination": "/ru/catalog/eeg/nejron-spektr-5"
+ },
+ {
+  "source": "/product/nejron-spektr-62",
+  "destination": "/ru/catalog/eeg/nejron-spektr-62"
+ },
+ {
+  "source": "/product/nejron-spektr-63",
+  "destination": "/ru/catalog/eeg/nejron-spektr-63"
+ },
+ {
+  "source": "/product/nejron-spektr-64",
+  "destination": "/ru/catalog/eeg/nejron-spektr-64"
+ },
+ {
+  "source": "/product/nejron-spektr-65",
+  "destination": "/ru/catalog/eeg/nejron-spektr-65"
+ },
+ {
+  "source": "/product/nejron-spektr-bos",
+  "destination": "/ru/catalog/eeg/nejron-spektr-bos"
+ },
+ {
+  "source": "/product/nejron-spektr-video",
+  "destination": "/ru/catalog/eeg/nejron-spektr-video"
+ },
+ {
+  "source": "/product/nejron-spektr-dvp",
+  "destination": "/ru/catalog/eeg/nejron-spektr-dvp"
+ },
+ {
+  "source": "/product/nejron-spektr-kvp",
+  "destination": "/ru/catalog/eeg/nejron-spektr-kvp"
+ },
+ {
+  "source": "/product/nejron-spektr-mcf",
+  "destination": "/ru/catalog/eeg/nejron-spektr-mcf"
+ },
+ {
+  "source": "/product/nejron-spektr-psg",
+  "destination": "/ru/catalog/eeg/nejron-spektr-psg"
+ },
+ {
+  "source": "/product/nejron-spektr-sm",
+  "destination": "/ru/catalog/eeg/nejron-spektr-sm"
+ },
+ {
+  "source": "/product/nejron-spektr-emg",
+  "destination": "/ru/catalog/eeg/nejron-spektr-emg"
+ },
+ {
+  "source": "/product/poli-spektr-ritm-eeg",
+  "destination": "/ru/catalog/eeg/poli-spektr-ritm-eeg"
+ },
+ {
+  "source": "/product/stojka-napolnaya-sn-3",
+  "destination": "/ru/catalog/eeg/stojka-napolnaya-sn-3"
+ },
+ {
+  "source": "/product/stojka-napolnaya-sn-7",
+  "destination": "/ru/catalog/eeg/stojka-napolnaya-sn-7"
+ },
+ {
+  "source": "/product/fotostimulyator-svetodiodnyj-fs-1",
+  "destination": "/ru/catalog/eeg/fotostimulyator-svetodiodnyj-fs-1"
+ },
+ {
+  "source": "/product/fotostimulyator-svetodiodnyj-fs-2",
+  "destination": "/ru/catalog/eeg/fotostimulyator-svetodiodnyj-fs-2"
+ },
+ {
+  "source": "/product/shlem-dlya-krepleniya-elektrodov-eeg-vzroslyj",
+  "destination": "/ru/catalog/eeg/shlem-dlya-krepleniya-elektrodov-eeg-vzroslyj"
+ },
+ {
+  "source": "/product/shlem-dlya-krepleniya-elektrodov-eeg-detskij",
+  "destination": "/ru/catalog/eeg/shlem-dlya-krepleniya-elektrodov-eeg-detskij"
+ },
+ {
+  "source": "/product/elektrod-eeg-mostikovyj",
+  "destination": "/ru/catalog/eeg/elektrod-eeg-mostikovyj"
+ },
+ {
+  "source": "/product/elektrod-eeg-ushnoj-chashechkovyj-s-kabelem-otvedeniya",
+  "destination": "/ru/catalog/eeg/elektrod-eeg-ushnoj-chashechkovyj-s-kabelem-otvedeniya"
+ },
+ {
+  "source": "/product/elektrod-eeg-chashechkovyj-s-kabelem-otvedeniya",
+  "destination": "/ru/catalog/eeg/elektrod-eeg-chashechkovyj-s-kabelem-otvedeniya"
+ },
+ {
+  "source": "/product/elektrodnaya-sistema-mcscap-sleep",
+  "destination": "/ru/catalog/eeg/elektrodnaya-sistema-mcscap-sleep"
+ },
+ {
+  "source": "/product/adapter-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-knopka",
+  "destination": "/ru/catalog/ekg/adapter-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-knopka"
+ },
+ {
+  "source": "/product/bipilab-kombi-p2-3",
+  "destination": "/ru/catalog/ekg/bipilab-kombi-p2-3"
+ },
+ {
+  "source": "/product/datchik-arterialnogo-pulsa-dap-1-mdash-s-kabelem-i-lentoj",
+  "destination": "/ru/catalog/ekg/datchik-arterialnogo-pulsa-dap-1-mdash-s-kabelem-i-lentoj"
+ },
+ {
+  "source": "/product/datchik-dyhaniya-termistornyj-ddt-9-09",
+  "destination": "/ru/catalog/ekg/datchik-dyhaniya-termistornyj-ddt-9-09"
+ },
+ {
+  "source": "/product/zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-unisprej-1-kg",
+  "destination": "/ru/catalog/ekg/zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-unisprej-1-kg"
+ },
+ {
+  "source": "/product/zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-unisprej-mdash-200-g",
+  "destination": "/ru/catalog/ekg/zhidkost-elektrodnaya-kontaktnaya-vysokoprovodyashhaya-unisprej-mdash-200-g"
+ },
+ {
+  "source": "/product/kabel-otvedenij-ekg-2-kanalnyj-ld05-001-475-002",
+  "destination": "/ru/catalog/ekg/kabel-otvedenij-ekg-2-kanalnyj-ld05-001-475-002"
+ },
+ {
+  "source": "/product/kabel-otvedenij-ekg-3-kanalnyj-ld07-001-475-002",
+  "destination": "/ru/catalog/ekg/kabel-otvedenij-ekg-3-kanalnyj-ld07-001-475-002"
+ },
+ {
+  "source": "/product/kabel-otvedenij-dlya-podkljucheniya-mnogorazovyh-elektrodov-ekg-dlya-poli-spektr",
+  "destination": "/ru/catalog/ekg/kabel-otvedenij-dlya-podkljucheniya-mnogorazovyh-elektrodov-ekg-dlya-poli-spektr"
+ },
+ {
+  "source": "/product/kabel-svyazi-usb",
+  "destination": "/ru/catalog/ekg/kabel-svyazi-usb"
+ },
+ {
+  "source": "/product/komplekt-elektrodov-dlya-nagruzochnogo-testirovaniya",
+  "destination": "/ru/catalog/ekg/komplekt-elektrodov-dlya-nagruzochnogo-testirovaniya"
+ },
+ {
+  "source": "/product/bplab",
+  "destination": "/ru/catalog/ekg/bplab"
+ },
+ {
+  "source": "/product/poli-spektr-8-ex",
+  "destination": "/ru/catalog/ekg/poli-spektr-8-ex"
+ },
+ {
+  "source": "/product/poli-spektr-8-e",
+  "destination": "/ru/catalog/ekg/poli-spektr-8-e"
+ },
+ {
+  "source": "/product/poli-spektr-mobile",
+  "destination": "/ru/catalog/ekg/poli-spektr-mobile"
+ },
+ {
+  "source": "/product/poli-spektr-qt",
+  "destination": "/ru/catalog/ekg/poli-spektr-qt"
+ },
+ {
+  "source": "/product/poli-spektr-vr",
+  "destination": "/ru/catalog/ekg/poli-spektr-vr"
+ },
+ {
+  "source": "/product/poli-spektr-ritm",
+  "destination": "/ru/catalog/ekg/poli-spektr-ritm"
+ },
+ {
+  "source": "/product/poli-spektr-sm",
+  "destination": "/ru/catalog/ekg/poli-spektr-sm"
+ },
+ {
+  "source": "/product/poli-spektr-sm-net",
+  "destination": "/ru/catalog/ekg/poli-spektr-sm-net"
+ },
+ {
+  "source": "/product/poli-spektr-srpv",
+  "destination": "/ru/catalog/ekg/poli-spektr-srpv"
+ },
+ {
+  "source": "/product/poli-spektr-ergo",
+  "destination": "/ru/catalog/ekg/poli-spektr-ergo"
+ },
+ {
+  "source": "/product/poli-spektr-net-analiz",
+  "destination": "/ru/catalog/ekg/poli-spektr-net-analiz"
+ },
+ {
+  "source": "/product/elektrod-ekg-grudnoj-mnogorazovyj",
+  "destination": "/ru/catalog/ekg/elektrod-ekg-grudnoj-mnogorazovyj"
+ },
+ {
+  "source": "/product/elektrod-ekg-mnogorazovyj-prizhimnoj-na-konechnost",
+  "destination": "/ru/catalog/ekg/elektrod-ekg-mnogorazovyj-prizhimnoj-na-konechnost"
+ },
+ {
+  "source": "/product/elektrod-ekg-odnorazovyj-f9060",
+  "destination": "/ru/catalog/ekg/elektrod-ekg-odnorazovyj-f9060"
+ },
+ {
+  "source": "/product/elektrod-ekg-odnorazovyj-f9079",
+  "destination": "/ru/catalog/ekg/elektrod-ekg-odnorazovyj-f9079"
+ },
+ {
+  "source": "/product/elektrodnyj-gel-uniagel-1-kg",
+  "destination": "/ru/catalog/ekg/elektrodnyj-gel-uniagel-1-kg"
+ },
+ {
+  "source": "/product/elektrodnyj-gel-uniagel-250-gr",
+  "destination": "/ru/catalog/ekg/elektrodnyj-gel-uniagel-250-gr"
+ },
+ {
+  "source": "/product/klaviatura-funkcionalnaya-kf-01-v-komplekte-s-kabelem-i-adapterom",
+  "destination": "/ru/catalog/emg/klaviatura-funkcionalnaya-kf-01-v-komplekte-s-kabelem-i-adapterom"
+ },
+ {
+  "source": "/product/klaviatura-funkcionalnaya-kf-02-v-komplekte-s-kabelem-i-adapterom",
+  "destination": "/ru/catalog/emg/klaviatura-funkcionalnaya-kf-02-v-komplekte-s-kabelem-i-adapterom"
+ },
+ {
+  "source": "/product/molotok-nevrologicheskij",
+  "destination": "/ru/catalog/emg/molotok-nevrologicheskij"
+ },
+ {
+  "source": "/product/nejro-mvp-4",
+  "destination": "/ru/catalog/emg/nejro-mvp-4"
+ },
+ {
+  "source": "/product/nejro-mvp-8",
+  "destination": "/ru/catalog/emg/nejro-mvp-8"
+ },
+ {
+  "source": "/product/nejro-mvp-mikro",
+  "destination": "/ru/catalog/emg/nejro-mvp-mikro"
+ },
+ {
+  "source": "/product/pasta-elektrodnaya-kleyashhaya-unipasta-mdash-120-g",
+  "destination": "/ru/catalog/emg/pasta-elektrodnaya-kleyashhaya-unipasta-mdash-120-g"
+ },
+ {
+  "source": "/product/elektrod-odnorazovyj-koncentricheskij-igolchatyj-v50600",
+  "destination": "/ru/catalog/emg/elektrod-odnorazovyj-koncentricheskij-igolchatyj-v50600"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-otvodyashhij-na-palec-kolcevoj-shirokij-eso-2-bez-kabelya",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-otvodyashhij-na-palec-kolcevoj-shirokij-eso-2-bez-kabelya"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-bez-kabelya-kolcevoj",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-bez-kabelya-kolcevoj"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-s-kabelem-otvedeniya-mdash-kolcevoj",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-otvodyashhij-na-palec-uzkij-eso-1-s-kabelem-otvedeniya-mdash-kolcevoj"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-otvodyashhij-na-palec-shirokij-eso-2-mdash-kolcevoj",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-otvodyashhij-na-palec-shirokij-eso-2-mdash-kolcevoj"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-es-1-mdash-detskij",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-es-1-mdash-detskij"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-es-2-mdash-vzroslyj",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-es-2-mdash-vzroslyj"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-es-2-mdash-vzroslyj",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-s-postoyannym-mezhelektrodnym-rasstoyaniem-so-semnymi-vkladyshami-es-2-mdash-vzroslyj"
+ },
+ {
+  "source": "/product/elektrod-stimulirujushhij-tokovyj-vilochkovyj-est-1-mdash-2-5-m",
+  "destination": "/ru/catalog/emg/elektrod-stimulirujushhij-tokovyj-vilochkovyj-est-1-mdash-2-5-m"
+ },
+ {
+  "source": "/product/elektrod-tokovyj-stimulirujushhij-vilochkovyj-est-2-mdash-2-5-m",
+  "destination": "/ru/catalog/emg/elektrod-tokovyj-stimulirujushhij-vilochkovyj-est-2-mdash-2-5-m"
+ },
+ {
+  "source": "/product/nejron-spektr-erg",
+  "destination": "/ru/catalog/erg/nejron-spektr-erg"
+ },
+ {
+  "source": "/product/originalnyj-perfuzor-udlinitel-b-braun",
+  "destination": "/ru/catalog/hirurgiya/originalnyj-perfuzor-udlinitel-b-braun"
+ },
+ {
+  "source": "/product/nejro-iom-16-s",
+  "destination": "/ru/catalog/iom/nejro-iom-16-s"
+ },
+ {
+  "source": "/product/nejro-iom-32-b",
+  "destination": "/ru/catalog/iom/nejro-iom-32-b"
+ },
+ {
+  "source": "/product/nejro-iom-32-s",
+  "destination": "/ru/catalog/iom/nejro-iom-32-s"
+ },
+ {
+  "source": "/product/nejro-iom-64-b",
+  "destination": "/ru/catalog/iom/nejro-iom-64-b"
+ },
+ {
+  "source": "/product/avtonomnaya-psg-pod-kontrolem-personala-tip-i",
+  "destination": "/ru/catalog/psg/avtonomnaya-psg-pod-kontrolem-personala-tip-i"
+ },
+ {
+  "source": "/product/ambulatornaya-psg-s-videoregistraciej-tip-ii",
+  "destination": "/ru/catalog/psg/ambulatornaya-psg-s-videoregistraciej-tip-ii"
+ },
+ {
+  "source": "/product/blok-pacienta-nejron-spektr-bp-psg",
+  "destination": "/ru/catalog/psg/blok-pacienta-nejron-spektr-bp-psg"
+ },
+ {
+  "source": "/product/datchik-vozdushnogo-potoka-ddd-1",
+  "destination": "/ru/catalog/psg/datchik-vozdushnogo-potoka-ddd-1"
+ },
+ {
+  "source": "/product/datchik-vozdushnogo-potoka-ddd-3-20",
+  "destination": "/ru/catalog/psg/datchik-vozdushnogo-potoka-ddd-3-20"
+ },
+ {
+  "source": "/product/datchik-vozdushnogo-potoka-ddd-4-20",
+  "destination": "/ru/catalog/psg/datchik-vozdushnogo-potoka-ddd-4-20"
+ },
+ {
+  "source": "/product/datchik-dyhaniya-ddd-2-mdash-nazalnaya-kanjulya-razem-3-5-stereo-2-m",
+  "destination": "/ru/catalog/psg/datchik-dyhaniya-ddd-2-mdash-nazalnaya-kanjulya-razem-3-5-stereo-2-m"
+ },
+ {
+  "source": "/product/datchik-dyhaniya-termistornyj-ddt-7-20",
+  "destination": "/ru/catalog/psg/datchik-dyhaniya-termistornyj-ddt-7-20"
+ },
+ {
+  "source": "/product/datchik-dyhaniya-termistornyj-ddt-8-10",
+  "destination": "/ru/catalog/psg/datchik-dyhaniya-termistornyj-ddt-8-10"
+ },
+ {
+  "source": "/product/datchik-indukcionnyj-ekskursii-grudnoj-kletki-i-brjushnoj-stenki",
+  "destination": "/ru/catalog/psg/datchik-indukcionnyj-ekskursii-grudnoj-kletki-i-brjushnoj-stenki"
+ },
+ {
+  "source": "/product/datchik-polozheniya-tela-dpt-2-22",
+  "destination": "/ru/catalog/psg/datchik-polozheniya-tela-dpt-2-22"
+ },
+ {
+  "source": "/product/datchik-pulsoksimetricheskij-spo2-mdash-detskij",
+  "destination": "/ru/catalog/psg/datchik-pulsoksimetricheskij-spo2-mdash-detskij"
+ },
+ {
+  "source": "/product/datchik-hrapa-dh-1",
+  "destination": "/ru/catalog/psg/datchik-hrapa-dh-1"
+ },
+ {
+  "source": "/product/kabel-dlya-podkljucheniya-odnorazovogo-elektroda-s-konnektorom-knopka-touch-proof",
+  "destination": "/ru/catalog/psg/kabel-dlya-podkljucheniya-odnorazovogo-elektroda-s-konnektorom-knopka-touch-proof"
+ },
+ {
+  "source": "/product/kanjulya-nazalnaya-vzroslaya-95-sm",
+  "destination": "/ru/catalog/psg/kanjulya-nazalnaya-vzroslaya-95-sm"
+ },
+ {
+  "source": "/product/kardiorespiratornyj-monitoring-tip-iii",
+  "destination": "/ru/catalog/psg/kardiorespiratornyj-monitoring-tip-iii"
+ },
+ {
+  "source": "/product/perehodnik-dlya-nazalnoj-kanjuli-mtll230-9",
+  "destination": "/ru/catalog/psg/perehodnik-dlya-nazalnoj-kanjuli-mtll230-9"
+ },
+ {
+  "source": "/product/stacionarnaya-psg-pod-kontrolem-personala-tip-i",
+  "destination": "/ru/catalog/psg/stacionarnaya-psg-pod-kontrolem-personala-tip-i"
+ },
+ {
+  "source": "/product/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-mdash-dlya-registracii-dvizheniya-konechnostej-belyj-3-m",
+  "destination": "/ru/catalog/psg/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-mdash-dlya-registracii-dvizheniya-konechnostej-belyj-3-m"
+ },
+ {
+  "source": "/product/blok-zvukovogo-stimulyatora",
+  "destination": "/ru/catalog/psihofiziologiya/blok-zvukovogo-stimulyatora"
+ },
+ {
+  "source": "/product/blok-elektronnyj-poliregistrator",
+  "destination": "/ru/catalog/psihofiziologiya/blok-elektronnyj-poliregistrator"
+ },
+ {
+  "source": "/product/datchik-pulsoksimetricheskij-spo2-mdash-vzroslyj-2",
+  "destination": "/ru/catalog/psihofiziologiya/datchik-pulsoksimetricheskij-spo2-mdash-vzroslyj-2"
+ },
+ {
+  "source": "/product/datchik-tepping-testa",
+  "destination": "/ru/catalog/psihofiziologiya/datchik-tepping-testa"
+ },
+ {
+  "source": "/product/dinamometr-kistevoj",
+  "destination": "/ru/catalog/psihofiziologiya/dinamometr-kistevoj"
+ },
+ {
+  "source": "/product/zritelno-motornyj-analizator",
+  "destination": "/ru/catalog/psihofiziologiya/zritelno-motornyj-analizator"
+ },
+ {
+  "source": "/product/kabel-otvedenij-ekg-dlya-otvedeniya-ot-konechnostej",
+  "destination": "/ru/catalog/psihofiziologiya/kabel-otvedenij-ekg-dlya-otvedeniya-ot-konechnostej"
+ },
+ {
+  "source": "/product/kartochka-ljushera",
+  "destination": "/ru/catalog/psihofiziologiya/kartochka-ljushera"
+ },
+ {
+  "source": "/product/knopka-pacienta-dlya-podkljucheniya-k-zritelno-motornomu-analizatoru-mdash-razem-micro-jack",
+  "destination": "/ru/catalog/psihofiziologiya/knopka-pacienta-dlya-podkljucheniya-k-zritelno-motornomu-analizatoru-mdash-razem-micro-jack"
+ },
+ {
+  "source": "/product/komplekt-krasno-chernyh-tablic-shulte-platonova",
+  "destination": "/ru/catalog/psihofiziologiya/komplekt-krasno-chernyh-tablic-shulte-platonova"
+ },
+ {
+  "source": "/product/komplekt-cherno-belyh-tablic-shulte-platonova",
+  "destination": "/ru/catalog/psihofiziologiya/komplekt-cherno-belyh-tablic-shulte-platonova"
+ },
+ {
+  "source": "/product/koordinaciometr",
+  "destination": "/ru/catalog/psihofiziologiya/koordinaciometr"
+ },
+ {
+  "source": "/product/ns-psihotest-br-detstvo",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-detstvo"
+ },
+ {
+  "source": "/product/ns-psihotest-br-kandidat",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-kandidat"
+ },
+ {
+  "source": "/product/ns-psihotest-br-profekstrim",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-profekstrim"
+ },
+ {
+  "source": "/product/ns-psihotest-br-sport",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-sport"
+ },
+ {
+  "source": "/product/ns-psihotest-br-start",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-start"
+ },
+ {
+  "source": "/product/ns-psihotest-br-transport",
+  "destination": "/ru/catalog/psihofiziologiya/ns-psihotest-br-transport"
+ },
+ {
+  "source": "/product/svetostimulyator-vynosnoj",
+  "destination": "/ru/catalog/psihofiziologiya/svetostimulyator-vynosnoj"
+ },
+ {
+  "source": "/product/testovaya-klaviatura",
+  "destination": "/ru/catalog/psihofiziologiya/testovaya-klaviatura"
+ },
+ {
+  "source": "/product/truba-zritelno-motornaya-mdash-tubus",
+  "destination": "/ru/catalog/psihofiziologiya/truba-zritelno-motornaya-mdash-tubus"
+ },
+ {
+  "source": "/product/shtativ-nastolnyj-v-sbore-shn-1h-mdash-bolshoj",
+  "destination": "/ru/catalog/psihofiziologiya/shtativ-nastolnyj-v-sbore-shn-1h-mdash-bolshoj"
+ },
+ {
+  "source": "/product/shtativ-nastolnyj-2",
+  "destination": "/ru/catalog/psihofiziologiya/shtativ-nastolnyj-2"
+ },
+ {
+  "source": "/product/elektrod-eeg-ushnoj-3",
+  "destination": "/ru/catalog/psihofiziologiya/elektrod-eeg-ushnoj-3"
+ },
+ {
+  "source": "/product/veloergometr-dlya-provedeniya-nagruzochnyh-testov-e-bike",
+  "destination": "/ru/catalog/reabilitaciya/veloergometr-dlya-provedeniya-nagruzochnyh-testov-e-bike"
+ },
+ {
+  "source": "/product/zhilet-krepleniya-elektrodov-dvuh-kanalov-ekg",
+  "destination": "/ru/catalog/reabilitaciya/zhilet-krepleniya-elektrodov-dvuh-kanalov-ekg"
+ },
+ {
+  "source": "/product/ns-psihotest-br-ekspert",
+  "destination": "/ru/catalog/reabilitaciya/ns-psihotest-br-ekspert"
+ },
+ {
+  "source": "/product/sistema-dlya-nbspkar-shydio-shyrea-shybili-shytacii-s-bos",
+  "destination": "/ru/catalog/reabilitaciya/sistema-dlya-nbspkar-shydio-shyrea-shybili-shytacii-s-bos"
+ },
+ {
+  "source": "/product/sredstvo-perevyazochnoe-i-fiksirujushhee-transpore",
+  "destination": "/ru/catalog/reabilitaciya/sredstvo-perevyazochnoe-i-fiksirujushhee-transpore"
+ },
+ {
+  "source": "/product/stojka-dlya-monitora-rackstone-pmw49-m-mdash-chernaya",
+  "destination": "/ru/catalog/reabilitaciya/stojka-dlya-monitora-rackstone-pmw49-m-mdash-chernaya"
+ },
+ {
+  "source": "/product/elektrod-ekg-odnorazovyj-pg10s-mdash-fiab-italiya",
+  "destination": "/ru/catalog/reabilitaciya/elektrod-ekg-odnorazovyj-pg10s-mdash-fiab-italiya"
+ },
+ {
+  "source": "/product/ergometr-corival-2",
+  "destination": "/ru/catalog/reabilitaciya/ergometr-corival-2"
+ },
+ {
+  "source": "/product/ergometr-model-valiant",
+  "destination": "/ru/catalog/reabilitaciya/ergometr-model-valiant"
+ },
+ {
+  "source": "/product/zaglushka-kalibrovochnaya",
+  "destination": "/ru/catalog/reo/zaglushka-kalibrovochnaya"
+ },
+ {
+  "source": "/product/kabel-otvedeniya-rvg-ns011103-030",
+  "destination": "/ru/catalog/reo/kabel-otvedeniya-rvg-ns011103-030"
+ },
+ {
+  "source": "/product/kabel-otvedeniya-reg-i-rvg-ns011103-032",
+  "destination": "/ru/catalog/reo/kabel-otvedeniya-reg-i-rvg-ns011103-032"
+ },
+ {
+  "source": "/product/kabel-otvedeniya-dlya-bipolyarnogo-rezhima",
+  "destination": "/ru/catalog/reo/kabel-otvedeniya-dlya-bipolyarnogo-rezhima"
+ },
+ {
+  "source": "/product/kabel-otvedeniya-dlya-tetrapolyarnogo-rezhima",
+  "destination": "/ru/catalog/reo/kabel-otvedeniya-dlya-tetrapolyarnogo-rezhima"
+ },
+ {
+  "source": "/product/reo-spektr-2",
+  "destination": "/ru/catalog/reo/reo-spektr-2"
+ },
+ {
+  "source": "/product/reo-spektr-2-v",
+  "destination": "/ru/catalog/reo/reo-spektr-2-v"
+ },
+ {
+  "source": "/product/reo-spektr-2-r",
+  "destination": "/ru/catalog/reo/reo-spektr-2-r"
+ },
+ {
+  "source": "/product/reo-spektr-3",
+  "destination": "/ru/catalog/reo/reo-spektr-3"
+ },
+ {
+  "source": "/product/reo-spektr-3-r",
+  "destination": "/ru/catalog/reo/reo-spektr-3-r"
+ },
+ {
+  "source": "/product/elektrod-dlya-bipolyarnoj-reg",
+  "destination": "/ru/catalog/reo/elektrod-dlya-bipolyarnoj-reg"
+ },
+ {
+  "source": "/product/elektrod-prkg",
+  "destination": "/ru/catalog/reo/elektrod-prkg"
+ },
+ {
+  "source": "/product/elektrod-rvg-iz-elektroprovodyashhej-tkani",
+  "destination": "/ru/catalog/reo/elektrod-rvg-iz-elektroprovodyashhej-tkani"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-rgg",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-rgg"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-reopulmonografii-mdash-46-h-28-mm",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-reopulmonografii-mdash-46-h-28-mm"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-rrg",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-rrg"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-rug",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-rug"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-integralnoj-reokardiografii-po-tishhenko",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-integralnoj-reokardiografii-po-tishhenko"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-reokardiografii-po-kubicheku-mdash-ruletka-grudnaya",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-reokardiografii-po-kubicheku-mdash-ruletka-grudnaya"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-reokardiografii-po-kubicheku-mdash-ruletka-shejnaya",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-reokardiografii-po-kubicheku-mdash-ruletka-shejnaya"
+ },
+ {
+  "source": "/product/elektrod-dlya-registracii-tetrapolyarnoj-reoencefalografii",
+  "destination": "/ru/catalog/reo/elektrod-dlya-registracii-tetrapolyarnoj-reoencefalografii"
+ },
+ {
+  "source": "/product/elektrod-rektalnyj-dlya-registracii-reoprostatografii-s-kabelem-otvedeniya",
+  "destination": "/ru/catalog/reo/elektrod-rektalnyj-dlya-registracii-reoprostatografii-s-kabelem-otvedeniya"
+ },
+ {
+  "source": "/product/sistema-dlya-obemnoj-sfigmografii-bplab-angio",
+  "destination": "/ru/catalog/sfigmografiya/sistema-dlya-obemnoj-sfigmografii-bplab-angio"
+ },
+ {
+  "source": "/product/spiro-spektr",
+  "destination": "/ru/catalog/spiro/spiro-spektr"
+ },
+ {
+  "source": "/product/audio-smart",
+  "destination": "/ru/catalog/surdologiya/audio-smart"
+ },
+ {
+  "source": "/product/kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof",
+  "destination": "/ru/catalog/surdologiya/kabel-dlya-podkljucheniya-odnorazovyh-elektrodov-s-konnektorom-alligator-touch-proof"
+ },
+ {
+  "source": "/product/nejro-audio",
+  "destination": "/ru/catalog/surdologiya/nejro-audio"
+ },
+ {
+  "source": "/product/nejro-audio-svp",
+  "destination": "/ru/catalog/surdologiya/nejro-audio-svp"
+ },
+ {
+  "source": "/product/nejro-audio-ta",
+  "destination": "/ru/catalog/surdologiya/nejro-audio-ta"
+ },
+ {
+  "source": "/product/nejron-spektr-61",
+  "destination": "/ru/catalog/surdologiya/nejron-spektr-61"
+ },
+ {
+  "source": "/product/podstavka-dlya-audio-smart",
+  "destination": "/ru/catalog/surdologiya/podstavka-dlya-audio-smart"
+ },
+ {
+  "source": "/product/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-evp-mdash-5-sht",
+  "destination": "/ru/catalog/surdologiya/elektrod-vp-chashechkovyj-s-kabelem-otvedeniya-evp-mdash-5-sht"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-id-02-100-100-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-id-02-100-100-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-mdash-placebo",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-id-02-100-p-100-mm-mdash-placebo"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-id-02-50-50-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-id-02-50-50-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-id-03-100-100-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-id-03-100-100-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-ohlazhdaemyj-id-02-100-o-100-mm-mdash-dlina-kabelya-1-5-m",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-ohlazhdaemyj-id-02-100-o-100-mm-mdash-dlina-kabelya-1-5-m"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-uglovoj-idu-02-100-100-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-uglovoj-idu-02-100-100-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-uglovoj-idu-02-100-p-100-mm-mdash-placebo",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-uglovoj-idu-02-100-p-100-mm-mdash-placebo"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-uglovoj-idu-03-100-100-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-uglovoj-idu-03-100-100-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-uglovoj-ohlazhdaemyj-idu-02-100-o-100-mm",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-uglovoj-ohlazhdaemyj-idu-02-100-o-100-mm"
+ },
+ {
+  "source": "/product/induktor-dvojnoj-vosmerka-uglovoj-ohlazhdaemyj-idu-02-100-o-p-100-mm-mdash-placebo",
+  "destination": "/ru/catalog/tms/induktor-dvojnoj-vosmerka-uglovoj-ohlazhdaemyj-idu-02-100-o-p-100-mm-mdash-placebo"
+ },
+ {
+  "source": "/product/kreslo-komfort-s-kronshtejnom-k-9",
+  "destination": "/ru/catalog/tms/kreslo-komfort-s-kronshtejnom-k-9"
+ },
+ {
+  "source": "/product/kronshtejn-dlya-razmeshheniya-induktora-magnitnogo-stimulyatora-v-nerabochem-sostoyanii-k-8-2",
+  "destination": "/ru/catalog/tms/kronshtejn-dlya-razmeshheniya-induktora-magnitnogo-stimulyatora-v-nerabochem-sostoyanii-k-8-2"
+ },
+ {
+  "source": "/product/licenziya-na-ispolzovanie-programmy-dlya-evm-nejro-ms-net",
+  "destination": "/ru/catalog/tms/licenziya-na-ispolzovanie-programmy-dlya-evm-nejro-ms-net"
+ },
+ {
+  "source": "/product/nejro-ms-d-diagnosticheskij",
+  "destination": "/ru/catalog/tms/nejro-ms-d-diagnosticheskij"
+ },
+ {
+  "source": "/product/nejro-ms-d-terapevticheskij",
+  "destination": "/ru/catalog/tms/nejro-ms-d-terapevticheskij"
+ },
+ {
+  "source": "/product/nejro-ms-d-terapevticheskij-rasshirennyj",
+  "destination": "/ru/catalog/tms/nejro-ms-d-terapevticheskij-rasshirennyj"
+ },
+ {
+  "source": "/product/bumaga-dlya-uzi-mitsubishi-k61b-ce-matovaya",
+  "destination": "/ru/catalog/uzi/bumaga-dlya-uzi-mitsubishi-k61b-ce-matovaya"
+ },
+ {
+  "source": "/product/bumaga-dlya-uzi",
+  "destination": "/ru/catalog/uzi/bumaga-dlya-uzi"
+ },
+ {
+  "source": "/product/gel-dlya-uzi-akugel-5-kg",
+  "destination": "/ru/catalog/uzi/gel-dlya-uzi-akugel-5-kg"
+ },
+ {
+  "source": "/product/gel-dlya-uzi-mediagel-srednej-vysokoj-vyazkosti-1-kg",
+  "destination": "/ru/catalog/uzi/gel-dlya-uzi-mediagel-srednej-vysokoj-vyazkosti-1-kg"
+ },
+ {
+  "source": "/product/gel-dlya-uzi-mediagel-srednej-vysokoj-vyazkosti-250-gr",
+  "destination": "/ru/catalog/uzi/gel-dlya-uzi-mediagel-srednej-vysokoj-vyazkosti-250-gr"
+ },
+ {
+  "source": "/product-category/ultrazvukovaya-diagnostika",
+  "destination": "/ru/catalog/uzi"
+ },
+ {
+  "source": "/product-category/:slug",
+  "destination": "/ru/catalog/:slug"
+ },
+ {
+  "source": "/shop",
+  "destination": "/ru/catalog"
+ },
+ {
+  "source": "/cart",
+  "destination": "/ru/catalog"
+ },
+ {
+  "source": "/checkout",
+  "destination": "/ru/catalog"
+ },
+ {
+  "source": "/my-account",
+  "destination": "/ru/catalog"
+ },
+ {
+  "source": "/wishlist",
+  "destination": "/ru/catalog"
+ },
+ {
+  "source": "/remont-i-servis",
+  "destination": "/ru/services"
+ },
+ {
+  "source": "/usloviya-dostavki",
+  "destination": "/ru/services"
+ },
+ {
+  "source": "/novosti",
+  "destination": "/ru/news"
+ },
+ {
+  "source": "/blog",
+  "destination": "/ru/news"
+ },
+ {
+  "source": "/2021/:path*",
+  "destination": "/ru/news"
+ },
+ {
+  "source": "/o-kompanii",
+  "destination": "/ru/about"
+ },
+ {
+  "source": "/nashi-partnery",
+  "destination": "/ru/partners"
+ },
+ {
+  "source": "/contacts",
+  "destination": "/ru/contacts"
+ },
+ {
+  "source": "/privacy-policy",
+  "destination": "/ru/privacy"
+ },
+ {
+  "source": "/:locale(ru|kz|en)/osnashchenie-kdl",
+  "destination": "/:locale/services"
+ }
+]
