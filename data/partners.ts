@@ -1,5 +1,5 @@
-// Производители с логотипами старого сайта suncarhealthcare.kz.
-const CDN = "https://suncarhealthcare.kz/wp-content/uploads/2021/10";
+// Производители. Логотипы взяты со старого сайта и лежат в public/media/partners.
+const CDN = "/media/partners";
 
 export const PARTNERS = [
   { name: "Neurosoft", country: "ru", area: "neuro", url: "https://neurosoft.ru", logo: `${CDN}/logo-neurosoft.jpg` },
